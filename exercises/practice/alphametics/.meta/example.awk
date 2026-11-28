@@ -16,9 +16,11 @@
 # assigned digits (via backtracking), then the column's arithmetic
 # is checked immediately. This prunes the search far more
 # aggressively than trying full permutations of every letter.
-function colchar(word, col,    L) {
-    L = length(word)
-    if (col < L) return substr(word, L - col, 1)
+function colchar(word, column_from_right,    word_length) {
+    # Columns are counted from the right, starting at zero.
+    word_length = length(word)
+    if (column_from_right < word_length)
+        return substr(word, word_length - column_from_right, 1)
     return ""
 }
 # Try every valid digit for newl[idx..m], then verify/recurse.
