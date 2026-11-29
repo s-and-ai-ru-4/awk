@@ -1,0 +1,368 @@
+{
+  "task": "R06-T035",
+  "student": {
+    "name": "Yash Jit",
+    "roll_no": "2601010399"
+  },
+  "exercise": "exercises/practice/affine-cipher",
+  "resolved_paths": {
+    "solution": "affine-cipher.awk",
+    "test": "test-affine-cipher.bats",
+    "example": ".meta/example.awk"
+  },
+  "tool_versions": {
+    "python3": "Python 3.14.7",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "awk": "awk version 20200816",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.8.2",
+    "git": "git version 2.55.0",
+    "os": "Darwin 27.0.0 (arm64) - macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "validation": {
+    "validator_command": "bin/validate_one_exercise exercises/practice/affine-cipher",
+    "validator_return_code": 0,
+    "expected_enabled_cases": 16,
+    "executed_cases": 16,
+    "passed_cases_count": 16,
+    "failed_cases_count": 0,
+    "named_cases_verified": {
+      "encode yes": true,
+      "encode no": true,
+      "encode OMG": true
+    },
+    "learner_stub_unsolved": true,
+    "learner_stub_unchanged": true,
+    "stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "example_sha256": "476f225f5029b92c3c9f39a18ccff03d8d018a9923bc003d1b25e2f863d42125",
+    "cases": [
+      {
+        "name": "encode yes",
+        "input": "encode|5|7|yes",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "xbt",
+        "actual_output": "xbt",
+        "passed": true
+      },
+      {
+        "name": "encode no",
+        "input": "encode|15|18|no",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "fu",
+        "actual_output": "fu",
+        "passed": true
+      },
+      {
+        "name": "encode OMG",
+        "input": "encode|21|3|OMG",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "lvz",
+        "actual_output": "lvz",
+        "passed": true
+      },
+      {
+        "name": "encode O M G",
+        "input": "encode|25|47|O M G",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "hjp",
+        "actual_output": "hjp",
+        "passed": true
+      },
+      {
+        "name": "encode mindblowingly",
+        "input": "encode|11|15|mindblowingly",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "rzcwa gnxzc dgt",
+        "actual_output": "rzcwa gnxzc dgt",
+        "passed": true
+      },
+      {
+        "name": "encode numbers",
+        "input": "encode|3|4|Testing,1 2 3, testing.",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "jqgjc rw123 jqgjc rw",
+        "actual_output": "jqgjc rw123 jqgjc rw",
+        "passed": true
+      },
+      {
+        "name": "encode deep thought",
+        "input": "encode|5|17|Truth is fiction.",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "iynia fdqfb ifje",
+        "actual_output": "iynia fdqfb ifje",
+        "passed": true
+      },
+      {
+        "name": "encode all the letters",
+        "input": "encode|17|33|The quick brown fox jumps over the lazy dog.",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "swxtj npvyk lruol iejdc blaxk swxmh qzglf",
+        "actual_output": "swxtj npvyk lruol iejdc blaxk swxmh qzglf",
+        "passed": true
+      },
+      {
+        "name": "encode with a not coprime to m",
+        "input": "encode|6|17|This is a test.",
+        "expected_status": "non-zero",
+        "actual_status": 1,
+        "expected_output": "a and m must be coprime.",
+        "actual_output": "-:1: assertion failed: a and m must be coprime.",
+        "passed": true
+      },
+      {
+        "name": "decode exercism",
+        "input": "decode|3|7|tytgn fjr",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "exercism",
+        "actual_output": "exercism",
+        "passed": true
+      },
+      {
+        "name": "decode a sentence",
+        "input": "decode|19|16|qdwju nqcro muwhn odqun oppmd aunwd o",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "anobstacleisoftenasteppingstone",
+        "actual_output": "anobstacleisoftenasteppingstone",
+        "passed": true
+      },
+      {
+        "name": "decode numbers",
+        "input": "decode|25|7|odpoz ub123 odpoz ub",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "testing123testing",
+        "actual_output": "testing123testing",
+        "passed": true
+      },
+      {
+        "name": "decode all the letters",
+        "input": "decode|17|33|swxtj npvyk lruol iejdc blaxk swxmh qzglf",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "thequickbrownfoxjumpsoverthelazydog",
+        "actual_output": "thequickbrownfoxjumpsoverthelazydog",
+        "passed": true
+      },
+      {
+        "name": "decode with no spaces in input",
+        "input": "decode|17|33|swxtjnpvyklruoliejdcblaxkswxmhqzglf",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "thequickbrownfoxjumpsoverthelazydog",
+        "actual_output": "thequickbrownfoxjumpsoverthelazydog",
+        "passed": true
+      },
+      {
+        "name": "decode with too many spaces",
+        "input": "decode|15|16|vszzm    cly   yd cg    qdp",
+        "expected_status": 0,
+        "actual_status": 0,
+        "expected_output": "jollygreengiant",
+        "actual_output": "jollygreengiant",
+        "passed": true
+      },
+      {
+        "name": "decode with a not coprime to m",
+        "input": "decode|13|5|Test",
+        "expected_status": "non-zero",
+        "actual_status": 1,
+        "expected_output": "a and m must be coprime.",
+        "actual_output": "-:1: assertion failed: a and m must be coprime.",
+        "passed": true
+      }
+    ]
+  },
+  "cost_model": {
+    "input_size_definition": "N = number of alphanumeric characters (letters a-z and digits 0-9) in the input phrase (field $4 of the pipe-delimited record `encode|a|b|phrase`), alongside raw phrase length L = length($4) scanned during gensub(/[^[:alnum:]]/, \"\", \"g\", $4).",
+    "domain_scales": true,
+    "encrypt_per_call_time_complexity": "O(1) per letter (5 arithmetic operations in encrypt/floorMod)",
+    "total_record_time_complexity": "O(N) arithmetic evaluations of encrypt(x) (1 call per letter, 0 per digit); in GNU Awk, accumulating `output` and `result` via repeated unbuffered string concatenation (`output = output ...` and `result = result \" \" substr(...)`) incurs O(N^2) character-copying cost for large N, while space complexity is O(N).",
+    "cost_statement_startup_vs_algorithm": "Process startup and gawk script compilation (plus the BEGIN block constructing the 26-letter Alphabet and AlphaIdx lookup tables and per-record gcd(a, 26) key validation) impose a fixed baseline overhead of 5.580 ms when measured on an empty phrase (N = 0), whereas the algorithm work (gensub/tolower/split preprocessing, N loop iterations with O(1) encrypt(x) = floorMod(a * x + b, 26) calls per letter, and grouped() 5-character chunking) is strictly separate and scales with input phrase length N.",
+    "startup_baseline_median_ms": 5.5797,
+    "measurements": [
+      {
+        "label": "Startup baseline (empty phrase)",
+        "n_symbols": 0,
+        "key": {
+          "a": 5,
+          "b": 7,
+          "m": 26,
+          "gcd_a_m": 1
+        },
+        "repetitions": 7,
+        "timings_ms": [
+          5.3879,
+          5.5797,
+          5.975,
+          5.6707,
+          5.3911,
+          5.585,
+          5.3696
+        ],
+        "median_total_ms": 5.5797,
+        "min_total_ms": 5.3696,
+        "max_total_ms": 5.975,
+        "estimated_net_algorithm_ms": 0.0,
+        "us_per_1k_symbols_net": 0.0,
+        "correctness_verified_before_timing": true,
+        "output_char_length": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "operations": {
+          "input_length_raw": 0,
+          "n_alnum_symbols": 0,
+          "begin_split_ops": 26,
+          "begin_alpha_idx_assigns": 26,
+          "gcd_calls": 4,
+          "encrypt_calls": 0,
+          "floormod_calls": 0,
+          "arithmetic_ops_in_encrypt": 0,
+          "digit_passthroughs": 0,
+          "alpha_lookups": 0,
+          "loop_output_concat_ops": 0,
+          "grouped_substr_calls": 1,
+          "grouped_concat_ops": 0
+        }
+      },
+      {
+        "label": "N = 1,000 symbols",
+        "n_symbols": 1000,
+        "key": {
+          "a": 5,
+          "b": 7,
+          "m": 26,
+          "gcd_a_m": 1
+        },
+        "repetitions": 7,
+        "timings_ms": [
+          7.077,
+          6.558,
+          5.9092,
+          5.8478,
+          6.0525,
+          6.2278,
+          5.957
+        ],
+        "median_total_ms": 6.0525,
+        "min_total_ms": 5.8478,
+        "max_total_ms": 7.077,
+        "estimated_net_algorithm_ms": 0.4728,
+        "us_per_1k_symbols_net": 472.8,
+        "correctness_verified_before_timing": true,
+        "output_char_length": 1199,
+        "output_sha256": "86d12038db40960f8432aeec8b3c73c9265094956b237e072cf6349293220ff2",
+        "operations": {
+          "input_length_raw": 1000,
+          "n_alnum_symbols": 1000,
+          "begin_split_ops": 26,
+          "begin_alpha_idx_assigns": 26,
+          "gcd_calls": 4,
+          "encrypt_calls": 900,
+          "floormod_calls": 900,
+          "arithmetic_ops_in_encrypt": 4500,
+          "digit_passthroughs": 100,
+          "alpha_lookups": 1000,
+          "loop_output_concat_ops": 1000,
+          "grouped_substr_calls": 200,
+          "grouped_concat_ops": 199
+        }
+      },
+      {
+        "label": "N = 10,000 symbols",
+        "n_symbols": 10000,
+        "key": {
+          "a": 5,
+          "b": 7,
+          "m": 26,
+          "gcd_a_m": 1
+        },
+        "repetitions": 7,
+        "timings_ms": [
+          8.7685,
+          8.8638,
+          8.7148,
+          8.8113,
+          8.8537,
+          8.6416,
+          9.1128
+        ],
+        "median_total_ms": 8.8113,
+        "min_total_ms": 8.6416,
+        "max_total_ms": 9.1128,
+        "estimated_net_algorithm_ms": 3.2316,
+        "us_per_1k_symbols_net": 323.16,
+        "correctness_verified_before_timing": true,
+        "output_char_length": 11999,
+        "output_sha256": "0099c92dea1c56b8b08b4966c394eb0a5c0de25424104b78635f9bc61c25ea85",
+        "operations": {
+          "input_length_raw": 10000,
+          "n_alnum_symbols": 10000,
+          "begin_split_ops": 26,
+          "begin_alpha_idx_assigns": 26,
+          "gcd_calls": 4,
+          "encrypt_calls": 9000,
+          "floormod_calls": 9000,
+          "arithmetic_ops_in_encrypt": 45000,
+          "digit_passthroughs": 1000,
+          "alpha_lookups": 10000,
+          "loop_output_concat_ops": 10000,
+          "grouped_substr_calls": 2000,
+          "grouped_concat_ops": 1999
+        }
+      },
+      {
+        "label": "N = 100,000 symbols",
+        "n_symbols": 100000,
+        "key": {
+          "a": 5,
+          "b": 7,
+          "m": 26,
+          "gcd_a_m": 1
+        },
+        "repetitions": 7,
+        "timings_ms": [
+          36.3402,
+          35.2851,
+          36.0181,
+          35.2992,
+          34.8317,
+          35.6122,
+          35.91
+        ],
+        "median_total_ms": 35.6122,
+        "min_total_ms": 34.8317,
+        "max_total_ms": 36.3402,
+        "estimated_net_algorithm_ms": 30.0325,
+        "us_per_1k_symbols_net": 300.325,
+        "correctness_verified_before_timing": true,
+        "output_char_length": 119999,
+        "output_sha256": "29851b6747901a4928a60f4390970ab3718b4297b7a01cf7d7c3d395159427de",
+        "operations": {
+          "input_length_raw": 100000,
+          "n_alnum_symbols": 100000,
+          "begin_split_ops": 26,
+          "begin_alpha_idx_assigns": 26,
+          "gcd_calls": 4,
+          "encrypt_calls": 90000,
+          "floormod_calls": 90000,
+          "arithmetic_ops_in_encrypt": 450000,
+          "digit_passthroughs": 10000,
+          "alpha_lookups": 100000,
+          "loop_output_concat_ops": 100000,
+          "grouped_substr_calls": 20000,
+          "grouped_concat_ops": 19999
+        }
+      }
+    ]
+  }
+}
