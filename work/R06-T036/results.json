@@ -1,0 +1,297 @@
+{
+  "task": "R06-T036",
+  "student": {
+    "name": "Yash Jit",
+    "roll_no": "2601010399"
+  },
+  "exercise": "exercises/practice/acronym",
+  "resolved_paths": {
+    "solution": "acronym.awk",
+    "test": "test-acronym.bats",
+    "example": ".meta/example.awk"
+  },
+  "tool_versions": {
+    "python3": "Python 3.14.7",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "awk": "awk version 20200816",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.8.2",
+    "git": "git version 2.55.0",
+    "os": "Darwin 27.0.0 (arm64) - macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "learner_stub": {
+    "unsolved": true,
+    "unchanged_in_git": true,
+    "sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+  },
+  "implementations": {
+    "reference": {
+      "label": "reference",
+      "source_path": "exercises/practice/acronym/.meta/example.awk",
+      "sha256": "658c76d50a3eb16b861c9c4b44ef0a918381e1725bc65e678f8f91ecff805230",
+      "validator_returncode": 0,
+      "tap_plan_count": 9,
+      "executed_count": 9,
+      "passed_count": 9,
+      "failed_count": 0,
+      "passed_names": [
+        "basic",
+        "lowercase words",
+        "punctuation",
+        "all caps word",
+        "punctuation without whitespace",
+        "very long abbreviation",
+        "consecutive delimiters",
+        "apostrophes",
+        "underscore emphasis"
+      ],
+      "failed_names": [],
+      "cases": [
+        {
+          "name": "basic",
+          "input": "Portable Network Graphics",
+          "expected_output": "PNG",
+          "actual_output": "PNG",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "lowercase words",
+          "input": "Ruby on Rails",
+          "expected_output": "ROR",
+          "actual_output": "ROR",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "punctuation",
+          "input": "First In, First Out",
+          "expected_output": "FIFO",
+          "actual_output": "FIFO",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "all caps word",
+          "input": "GNU Image Manipulation Program",
+          "expected_output": "GIMP",
+          "actual_output": "GIMP",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "punctuation without whitespace",
+          "input": "Complementary metal-oxide semiconductor",
+          "expected_output": "CMOS",
+          "actual_output": "CMOS",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "very long abbreviation",
+          "input": "Rolling On The Floor Laughing So Hard That My Dogs Came Over And Licked Me",
+          "expected_output": "ROTFLSHTMDCOALM",
+          "actual_output": "ROTFLSHTMDCOALM",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "consecutive delimiters",
+          "input": "Something - I made up from thin air",
+          "expected_output": "SIMUFTA",
+          "actual_output": "SIMUFTA",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "apostrophes",
+          "input": "Halley's Comet",
+          "expected_output": "HC",
+          "actual_output": "HC",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "underscore emphasis",
+          "input": "The Road _Not_ Taken",
+          "expected_output": "TRNT",
+          "actual_output": "TRNT",
+          "returncode": 0,
+          "passed": true
+        }
+      ]
+    },
+    "alternative": {
+      "label": "alternative",
+      "source_path": "work/R06-T036/alternative.awk",
+      "sha256": "3ee84eb5e33420fca79a98024c2c8f6670a2b61366ccf73545afe341f09d3168",
+      "validator_returncode": 0,
+      "tap_plan_count": 9,
+      "executed_count": 9,
+      "passed_count": 9,
+      "failed_count": 0,
+      "passed_names": [
+        "basic",
+        "lowercase words",
+        "punctuation",
+        "all caps word",
+        "punctuation without whitespace",
+        "very long abbreviation",
+        "consecutive delimiters",
+        "apostrophes",
+        "underscore emphasis"
+      ],
+      "failed_names": [],
+      "cases": [
+        {
+          "name": "basic",
+          "input": "Portable Network Graphics",
+          "expected_output": "PNG",
+          "actual_output": "PNG",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "lowercase words",
+          "input": "Ruby on Rails",
+          "expected_output": "ROR",
+          "actual_output": "ROR",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "punctuation",
+          "input": "First In, First Out",
+          "expected_output": "FIFO",
+          "actual_output": "FIFO",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "all caps word",
+          "input": "GNU Image Manipulation Program",
+          "expected_output": "GIMP",
+          "actual_output": "GIMP",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "punctuation without whitespace",
+          "input": "Complementary metal-oxide semiconductor",
+          "expected_output": "CMOS",
+          "actual_output": "CMOS",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "very long abbreviation",
+          "input": "Rolling On The Floor Laughing So Hard That My Dogs Came Over And Licked Me",
+          "expected_output": "ROTFLSHTMDCOALM",
+          "actual_output": "ROTFLSHTMDCOALM",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "consecutive delimiters",
+          "input": "Something - I made up from thin air",
+          "expected_output": "SIMUFTA",
+          "actual_output": "SIMUFTA",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "apostrophes",
+          "input": "Halley's Comet",
+          "expected_output": "HC",
+          "actual_output": "HC",
+          "returncode": 0,
+          "passed": true
+        },
+        {
+          "name": "underscore emphasis",
+          "input": "The Road _Not_ Taken",
+          "expected_output": "TRNT",
+          "actual_output": "TRNT",
+          "returncode": 0,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "structural_comparison": {
+    "skeletons_differ": true,
+    "ref_skeleton": "BEGIN { FS = \"ID\" } { ID = \"ID\" for (ID=1; ID<=NF; ID++) { gsub(/ID/, \"ID\", $ID) ID = ID substr($ID, 1, 1) } print toupper(ID) }",
+    "alt_skeleton": "{ ID = \"ID\" ID = 1 ID = length($0) for (ID = 1; ID <= ID; ID++) { ID = substr($0, ID, 1) if (ID ~ /ID/) { ID = 1 } else if (ID ~ /ID/) { if (ID) { ID = ID toupper(ID) ID = 0 } } } print ID }",
+    "ref_features": {
+      "uses_BEGIN_block": true,
+      "sets_FS": true,
+      "iterates_NF_fields": true,
+      "uses_gsub": true,
+      "mutates_fields_dollar_i": true,
+      "uses_length_dollar_0": false,
+      "uses_regex_match_operator": false
+    },
+    "alt_features": {
+      "uses_BEGIN_block": false,
+      "sets_FS": false,
+      "iterates_NF_fields": false,
+      "uses_gsub": false,
+      "mutates_fields_dollar_i": false,
+      "uses_length_dollar_0": true,
+      "uses_regex_match_operator": true
+    },
+    "differing_structural_axes": [
+      "uses_BEGIN_block",
+      "sets_FS",
+      "iterates_NF_fields",
+      "uses_gsub",
+      "mutates_fields_dollar_i",
+      "uses_length_dollar_0",
+      "uses_regex_match_operator"
+    ],
+    "differing_axes_count": 7
+  },
+  "extra_edge_case_comparisons": [
+    {
+      "category": "hyphenated phrase",
+      "input": "Liquid-crystal-display monitor",
+      "expected_output": "LCDM",
+      "reference_output": "LCDM",
+      "alternative_output": "LCDM",
+      "agree": true
+    },
+    {
+      "category": "phrase with apostrophes",
+      "input": "Thank George It's Friday! Don't Worry",
+      "expected_output": "TGIFDW",
+      "reference_output": "TGIFDW",
+      "alternative_output": "TGIFDW",
+      "agree": true
+    },
+    {
+      "category": "extra whitespace and tabs",
+      "input": "   As   \t  Soon \t\t As   Possible   ",
+      "expected_output": "ASAP",
+      "reference_output": "ASAP",
+      "alternative_output": "ASAP",
+      "agree": true
+    },
+    {
+      "category": "underscore emphasis and punctuation",
+      "input": "__Hyper_Text__ -- _Markup_ *Language*!",
+      "expected_output": "HML",
+      "reference_output": "HML",
+      "alternative_output": "HML",
+      "agree": true
+    },
+    {
+      "category": "leading non-letter after hyphen",
+      "input": "Self-__contained underwater - 'breathing' apparatus",
+      "expected_output": "SCUBA",
+      "reference_output": "SCUBA",
+      "alternative_output": "SCUBA",
+      "agree": true
+    }
+  ]
+}
