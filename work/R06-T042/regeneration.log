@@ -1,0 +1,6 @@
+[PASS] two_generations_identical_after_normalisation
+[PASS] generation_matches_committed_file
+[PASS] raw_difference_is_timestamp_only
+[PASS] every_enabled_case_generated_in_order
+[PASS] every_enabled_case_found_in_specs
+generated 9 cases (8 from tests.toml + 1 template-only)

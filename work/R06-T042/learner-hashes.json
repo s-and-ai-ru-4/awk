@@ -1,0 +1,10 @@
+{
+  "after": {
+    "exercises/practice/pascals-triangle/pascals-triangle.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "exercises/practice/pascals-triangle/test-pascals-triangle.bats": "33cc33110fb5eec3905d0b711e2c83afe58f6c2708a670d895bb3d2a9fe105cb"
+  },
+  "before": {
+    "exercises/practice/pascals-triangle/pascals-triangle.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "exercises/practice/pascals-triangle/test-pascals-triangle.bats": "33cc33110fb5eec3905d0b711e2c83afe58f6c2708a670d895bb3d2a9fe105cb"
+  }
+}

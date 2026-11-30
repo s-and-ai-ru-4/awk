@@ -1,0 +1,148 @@
+{
+  "broken_reference": {
+    "command": "bin/validate_one_exercise exercises/practice/pascals-triangle",
+    "executed": 9,
+    "failed": 8,
+    "filter": null,
+    "passed": 1,
+    "plan": 9,
+    "reference": "/var/folders/2q/xwbbvy5935l9sg73txzqj_p00000gn/T/tmp8dvqirxb.awk",
+    "returncode": 1,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "zero rows",
+        "number": 1,
+        "skipped": false,
+        "status": "not ok"
+      },
+      {
+        "name": "single row",
+        "number": 2,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "two rows",
+        "number": 3,
+        "skipped": false,
+        "status": "not ok"
+      },
+      {
+        "name": "three rows",
+        "number": 4,
+        "skipped": false,
+        "status": "not ok"
+      },
+      {
+        "name": "four rows",
+        "number": 5,
+        "skipped": false,
+        "status": "not ok"
+      },
+      {
+        "name": "five rows",
+        "number": 6,
+        "skipped": false,
+        "status": "not ok"
+      },
+      {
+        "name": "six rows",
+        "number": 7,
+        "skipped": false,
+        "status": "not ok"
+      },
+      {
+        "name": "ten rows",
+        "number": 8,
+        "skipped": false,
+        "status": "not ok"
+      },
+      {
+        "name": "two triangles",
+        "number": 9,
+        "skipped": false,
+        "status": "not ok"
+      }
+    ]
+  },
+  "reference": {
+    "command": "bin/validate_one_exercise exercises/practice/pascals-triangle",
+    "executed": 9,
+    "failed": 0,
+    "filter": null,
+    "passed": 9,
+    "plan": 9,
+    "reference": "exercises/practice/pascals-triangle/.meta/example.awk",
+    "returncode": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "zero rows",
+        "number": 1,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "single row",
+        "number": 2,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "two rows",
+        "number": 3,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "three rows",
+        "number": 4,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "four rows",
+        "number": 5,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "five rows",
+        "number": 6,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "six rows",
+        "number": 7,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "ten rows",
+        "number": 8,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "two triangles",
+        "number": 9,
+        "skipped": false,
+        "status": "ok"
+      }
+    ]
+  },
+  "zero_tests": {
+    "command": "bin/validate_one_exercise exercises/practice/pascals-triangle",
+    "executed": 0,
+    "failed": 0,
+    "filter": "^no such test$",
+    "passed": 0,
+    "plan": 0,
+    "reference": "exercises/practice/pascals-triangle/.meta/example.awk",
+    "returncode": 1,
+    "skipped": 0,
+    "tests": []
+  }
+}
