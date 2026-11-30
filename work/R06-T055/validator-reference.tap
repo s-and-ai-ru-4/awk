@@ -1,0 +1,11 @@
+Processing leap
+1..9
+ok 1 year not divisible by 4 in common year
+ok 2 year divisible by 2, not divisible by 4 in common year
+ok 3 year divisible by 4, not divisible by 100 in leap year
+ok 4 year divisible by 4 and 5 is still a leap year
+ok 5 year divisible by 100, not divisible by 400 in common year
+ok 6 year divisible by 100 but not by 3 is still not a leap year
+ok 7 year divisible by 400 is leap year
+ok 8 year divisible by 400 but not by 125 is still a leap year
+ok 9 year divisible by 200, not divisible by 400 in common year

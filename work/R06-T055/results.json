@@ -1,0 +1,173 @@
+{
+  "task": "R06-T055",
+  "timestamp_utc": "2026-11-30T19:38:13+00:00",
+  "exercise": "exercises/practice/leap",
+  "resolved_paths": {
+    "config": "exercises/practice/leap/.meta/config.json",
+    "solution": "exercises/practice/leap/leap.awk",
+    "test": "exercises/practice/leap/test-leap.bats",
+    "example": "exercises/practice/leap/.meta/example.awk"
+  },
+  "enabled_tests_toml_count": 9,
+  "validation": {
+    "returncode": 0,
+    "executed_cases": 9,
+    "planned_cases": 9,
+    "passed_cases": 9,
+    "failed_cases": 0,
+    "anchored_cases_passed": [
+      "year not divisible by 4 in common year",
+      "year divisible by 2, not divisible by 4 in common year",
+      "year divisible by 4, not divisible by 100 in leap year"
+    ]
+  },
+  "complexity": {
+    "input_size_definition": "One single-record integer year ($1); fixed-domain exercise",
+    "time_bound": "O(1) per record (1 to 3 modulo checks, 1 to 3 comparisons, short-circuit && and ||)",
+    "space_bound": "O(1) (no loops or arrays)",
+    "stream_note": "Process startup and AWK compilation dominate single-record runtime; multi-record streams scale O(N) across N lines."
+  },
+  "timings": [
+    {
+      "case": "year not divisible by 4 in common year",
+      "uuid": "6466b30d-519c-438e-935d-388224ab5223",
+      "input": "2015",
+      "expected_output": "false",
+      "actual_output": "false",
+      "branch": "not divisible by 4 (short-circuit &&)",
+      "modulos_executed": 1,
+      "comparisons_executed": 1,
+      "repetitions": 5,
+      "samples_ms": [
+        5.473,
+        4.903,
+        4.953,
+        4.964,
+        5.12
+      ],
+      "median_ms": 4.964,
+      "min_ms": 4.903,
+      "max_ms": 5.473
+    },
+    {
+      "case": "year divisible by 2, not divisible by 4 in common year",
+      "uuid": "ac227e82-ee82-4a09-9eb6-4f84331ffdb0",
+      "input": "1970",
+      "expected_output": "false",
+      "actual_output": "false",
+      "branch": "divisible by 2, not 4 (short-circuit &&)",
+      "modulos_executed": 1,
+      "comparisons_executed": 1,
+      "repetitions": 5,
+      "samples_ms": [
+        4.922,
+        5.12,
+        5.133,
+        4.9,
+        5.055
+      ],
+      "median_ms": 5.055,
+      "min_ms": 4.9,
+      "max_ms": 5.133
+    },
+    {
+      "case": "year divisible by 4, not divisible by 100 in leap year",
+      "uuid": "4fe9b84c-8e65-489e-970b-856d60b8b78e",
+      "input": "1996",
+      "expected_output": "true",
+      "actual_output": "true",
+      "branch": "divisible by 4, not 100 (short-circuit ||)",
+      "modulos_executed": 2,
+      "comparisons_executed": 2,
+      "repetitions": 5,
+      "samples_ms": [
+        4.884,
+        4.992,
+        4.999,
+        4.859,
+        5.045
+      ],
+      "median_ms": 4.992,
+      "min_ms": 4.859,
+      "max_ms": 5.045
+    },
+    {
+      "case": "year divisible by 100, not divisible by 400 in common year",
+      "uuid": "78a7848f-9667-4192-ae53-87b30c9a02dd",
+      "input": "2100",
+      "expected_output": "false",
+      "actual_output": "false",
+      "branch": "divisible by 100, not 400 (all 3 checks)",
+      "modulos_executed": 3,
+      "comparisons_executed": 3,
+      "repetitions": 5,
+      "samples_ms": [
+        4.871,
+        4.894,
+        5.322,
+        5.131,
+        4.871
+      ],
+      "median_ms": 4.894,
+      "min_ms": 4.871,
+      "max_ms": 5.322
+    },
+    {
+      "case": "year divisible by 400 is leap year",
+      "uuid": "42ee56ad-d3e6-48f1-8e3f-c84078d916fc",
+      "input": "2000",
+      "expected_output": "true",
+      "actual_output": "true",
+      "branch": "divisible by 400 (all 3 checks)",
+      "modulos_executed": 3,
+      "comparisons_executed": 3,
+      "repetitions": 5,
+      "samples_ms": [
+        5.117,
+        4.994,
+        4.981,
+        5.006,
+        4.939
+      ],
+      "median_ms": 4.994,
+      "min_ms": 4.939,
+      "max_ms": 5.117
+    }
+  ],
+  "stub": {
+    "stub_path": "exercises/practice/leap/leap.awk",
+    "stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "bats_returncode": 1,
+    "still_unsolved": true
+  },
+  "docs": {
+    "maintenance_doc": "docs/maintenance/leap.md",
+    "example_comment_present": true
+  },
+  "failure_guards": [
+    {
+      "guard": "zero_test_tap",
+      "rejected": true,
+      "reason": "Zero-test run detected (TAP plan 1..0)"
+    },
+    {
+      "guard": "assertion_failure_tap",
+      "rejected": true,
+      "reason": "Test assertions failed: ['year not divisible by 4 in common year']"
+    },
+    {
+      "guard": "non_zero_child_exit",
+      "rejected": true
+    }
+  ],
+  "tool_versions": {
+    "python3": "3.14.5",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.7.1-apple",
+    "git": "git version 2.55.0",
+    "configlet": "4.0.3"
+  },
+  "status": "PASS"
+}

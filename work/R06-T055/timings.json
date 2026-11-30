@@ -1,0 +1,107 @@
+[
+  {
+    "case": "year not divisible by 4 in common year",
+    "uuid": "6466b30d-519c-438e-935d-388224ab5223",
+    "input": "2015",
+    "expected_output": "false",
+    "actual_output": "false",
+    "branch": "not divisible by 4 (short-circuit &&)",
+    "modulos_executed": 1,
+    "comparisons_executed": 1,
+    "repetitions": 5,
+    "samples_ms": [
+      5.473,
+      4.903,
+      4.953,
+      4.964,
+      5.12
+    ],
+    "median_ms": 4.964,
+    "min_ms": 4.903,
+    "max_ms": 5.473
+  },
+  {
+    "case": "year divisible by 2, not divisible by 4 in common year",
+    "uuid": "ac227e82-ee82-4a09-9eb6-4f84331ffdb0",
+    "input": "1970",
+    "expected_output": "false",
+    "actual_output": "false",
+    "branch": "divisible by 2, not 4 (short-circuit &&)",
+    "modulos_executed": 1,
+    "comparisons_executed": 1,
+    "repetitions": 5,
+    "samples_ms": [
+      4.922,
+      5.12,
+      5.133,
+      4.9,
+      5.055
+    ],
+    "median_ms": 5.055,
+    "min_ms": 4.9,
+    "max_ms": 5.133
+  },
+  {
+    "case": "year divisible by 4, not divisible by 100 in leap year",
+    "uuid": "4fe9b84c-8e65-489e-970b-856d60b8b78e",
+    "input": "1996",
+    "expected_output": "true",
+    "actual_output": "true",
+    "branch": "divisible by 4, not 100 (short-circuit ||)",
+    "modulos_executed": 2,
+    "comparisons_executed": 2,
+    "repetitions": 5,
+    "samples_ms": [
+      4.884,
+      4.992,
+      4.999,
+      4.859,
+      5.045
+    ],
+    "median_ms": 4.992,
+    "min_ms": 4.859,
+    "max_ms": 5.045
+  },
+  {
+    "case": "year divisible by 100, not divisible by 400 in common year",
+    "uuid": "78a7848f-9667-4192-ae53-87b30c9a02dd",
+    "input": "2100",
+    "expected_output": "false",
+    "actual_output": "false",
+    "branch": "divisible by 100, not 400 (all 3 checks)",
+    "modulos_executed": 3,
+    "comparisons_executed": 3,
+    "repetitions": 5,
+    "samples_ms": [
+      4.871,
+      4.894,
+      5.322,
+      5.131,
+      4.871
+    ],
+    "median_ms": 4.894,
+    "min_ms": 4.871,
+    "max_ms": 5.322
+  },
+  {
+    "case": "year divisible by 400 is leap year",
+    "uuid": "42ee56ad-d3e6-48f1-8e3f-c84078d916fc",
+    "input": "2000",
+    "expected_output": "true",
+    "actual_output": "true",
+    "branch": "divisible by 400 (all 3 checks)",
+    "modulos_executed": 3,
+    "comparisons_executed": 3,
+    "repetitions": 5,
+    "samples_ms": [
+      5.117,
+      4.994,
+      4.981,
+      5.006,
+      4.939
+    ],
+    "median_ms": 4.994,
+    "min_ms": 4.939,
+    "max_ms": 5.117
+  }
+]
