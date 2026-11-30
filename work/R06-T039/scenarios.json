@@ -1,0 +1,129 @@
+[
+  {
+    "command": "python3 tools/course_checks/r06-t039.py",
+    "exit_status": 0,
+    "learner_hashes": {
+      "after": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "before": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      }
+    },
+    "leftover_temp_entries": [],
+    "report": {
+      "executed": 7,
+      "exit_status": 0,
+      "failed": [],
+      "interrupted": null,
+      "learner_files_unchanged": true,
+      "passed": 7,
+      "plan": 7,
+      "returncode": 0,
+      "skipped": 0,
+      "tmpdir_removed": true
+    },
+    "scenario": "real reference",
+    "stderr": "",
+    "stdout": "Processing pythagorean-triplet\n1..7\nok 1 triplets whose sum is 12\nok 2 triplets whose sum is 108\nok 3 triplets whose sum is 1000\nok 4 no matching triplets for 1001\nok 5 returns all matching triplets\nok 6 several matching triplets\nok 7 triplets for large number\nexecuted 7 case(s): 7 passed, 0 failed, 0 skipped\nlearner files unchanged: True\n"
+  },
+  {
+    "command": "python3 tools/course_checks/r06-t039.py --reference /Users/yash/Desktop/system and ai essentials/awk/work/R06-T039/failing-reference.awk",
+    "exit_status": 1,
+    "learner_hashes": {
+      "after": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "before": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      }
+    },
+    "leftover_temp_entries": [],
+    "report": {
+      "executed": 7,
+      "exit_status": 1,
+      "failed": [
+        "triplets whose sum is 108",
+        "triplets whose sum is 1000",
+        "no matching triplets for 1001",
+        "returns all matching triplets",
+        "several matching triplets",
+        "triplets for large number"
+      ],
+      "interrupted": null,
+      "learner_files_unchanged": true,
+      "passed": 1,
+      "plan": 7,
+      "returncode": 1,
+      "skipped": 0,
+      "tmpdir_removed": true
+    },
+    "scenario": "failing reference",
+    "stderr": "",
+    "stdout": "Processing pythagorean-triplet\n1..7\nok 1 triplets whose sum is 12\nnot ok 2 triplets whose sum is 108\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-pythagorean-triplet.bats, line 25)\n#   `assert_output \"$expected\"' failed\n#\n# -- output differs --\n# expected : 27,36,45\n# actual   : 3,4,5\n# --\n#\nnot ok 3 triplets whose sum is 1000\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-pythagorean-triplet.bats, line 36)\n#   `assert_output \"$expected\"' failed\n#\n# -- output differs --\n# expected : 200,375,425\n# actual   : 3,4,5\n# --\n#\nnot ok 4 no matching triplets for 1001\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-pythagorean-triplet.bats, line 47)\n#   `assert_output \"$expected\"' failed\n#\n# -- output differs --\n# expected :\n# actual   : 3,4,5\n# --\n#\nnot ok 5 returns all matching triplets\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-pythagorean-triplet.bats, line 59)\n#   `assert_output \"$expected\"' failed\n#\n# -- output differs --\n# expected (2 lines):\n#   9,40,41\n#   15,36,39\n# actual (1 lines):\n#   3,4,5\n# --\n#\nnot ok 6 several matching triplets\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-pythagorean-triplet.bats, line 77)\n#   `assert_output \"$expected\"' failed\n#\n# -- output differs --\n# expected (8 lines):\n#   40,399,401\n#   56,390,394\n#   105,360,375\n#   120,350,370\n#   140,336,364\n#   168,315,357\n#   210,280,350\n#   240,252,348\n# actual (1 lines):\n#   3,4,5\n# --\n#\nnot ok 7 triplets for large number\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-pythagorean-triplet.bats, line 92)\n#   `assert_output \"$expected\"' failed\n#\n# -- output differs --\n# expected (5 lines):\n#   1200,14375,14425\n#   1875,14000,14125\n#   5000,12000,13000\n#   6000,11250,12750\n#   7500,10000,12500\n# actual (1 lines):\n#   3,4,5\n# --\n#\nexecuted 7 case(s): 1 passed, 6 failed, 0 skipped\nlearner files unchanged: True\n"
+  },
+  {
+    "command": "python3 tools/course_checks/r06-t039.py --filter ^no such test$",
+    "exit_status": 3,
+    "learner_hashes": {
+      "after": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "before": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      }
+    },
+    "leftover_temp_entries": [],
+    "report": {
+      "executed": 0,
+      "exit_status": 3,
+      "failed": [],
+      "interrupted": null,
+      "learner_files_unchanged": true,
+      "passed": 0,
+      "plan": 0,
+      "returncode": 1,
+      "skipped": 0,
+      "tmpdir_removed": true
+    },
+    "scenario": "empty test selection",
+    "stderr": "ERROR: Found no tests. (Try `--allow-empty-suite`?)",
+    "stdout": "Processing pythagorean-triplet\n1..0\nexecuted 0 case(s): 0 passed, 0 failed, 0 skipped\nlearner files unchanged: True\n"
+  },
+  {
+    "command": "python3 tools/course_checks/r06-t039.py --reference /Users/yash/Desktop/system and ai essentials/awk/work/R06-T039/slow-reference.awk",
+    "exit_status": 130,
+    "learner_hashes": {
+      "after": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "before": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      }
+    },
+    "leftover_temp_entries": [],
+    "report": {
+      "executed": null,
+      "exit_status": 130,
+      "failed": null,
+      "interrupted": "SIGINT",
+      "learner_files_unchanged": true,
+      "passed": null,
+      "plan": null,
+      "returncode": null,
+      "skipped": null,
+      "tmpdir_removed": true
+    },
+    "scenario": "interrupted run",
+    "stderr": "interrupted (SIGINT); temporary files removed: True\n",
+    "stdout": "learner files unchanged: True\n"
+  }
+]
