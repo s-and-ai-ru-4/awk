@@ -1,0 +1,187 @@
+{
+  "task": "R06-T037",
+  "student": {
+    "name": "Yash Jit",
+    "roll_no": "2601010399"
+  },
+  "exercise": "exercises/practice/killer-sudoku-helper",
+  "resolved_paths": {
+    "solution": "killer-sudoku-helper.awk",
+    "test": "test-killer-sudoku-helper.bats",
+    "example": ".meta/example.awk"
+  },
+  "tool_versions": {
+    "python3": "Python 3.14.7",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "awk": "awk version 20200816",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.8.2",
+    "git": "git version 2.55.0",
+    "os": "Darwin 27.0.0 (arm64) - macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "validation": {
+    "validator_command": "bin/validate_one_exercise exercises/practice/killer-sudoku-helper",
+    "validator_returncode": 0,
+    "expected_enabled_cases": 13,
+    "executed_cases": 13,
+    "passed_cases_count": 13,
+    "failed_cases_count": 0,
+    "named_cases_verified": {
+      "1": true,
+      "2": true,
+      "3": true
+    },
+    "learner_stub_unsolved": true,
+    "learner_stub_unchanged": true,
+    "stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "example_sha256": "50e074a7cac7e94793d33aff503e4087874539da3b31b7dabae2d0358eeac0f3",
+    "cases": [
+      {
+        "name": "1",
+        "input": "1 1",
+        "expected_output": "1",
+        "actual_output": "1",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "2",
+        "input": "2 1",
+        "expected_output": "2",
+        "actual_output": "2",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "3",
+        "input": "3 1",
+        "expected_output": "3",
+        "actual_output": "3",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "4",
+        "input": "4 1",
+        "expected_output": "4",
+        "actual_output": "4",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "5",
+        "input": "5 1",
+        "expected_output": "5",
+        "actual_output": "5",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "6",
+        "input": "6 1",
+        "expected_output": "6",
+        "actual_output": "6",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "7",
+        "input": "7 1",
+        "expected_output": "7",
+        "actual_output": "7",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "8",
+        "input": "8 1",
+        "expected_output": "8",
+        "actual_output": "8",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "9",
+        "input": "9 1",
+        "expected_output": "9",
+        "actual_output": "9",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "Cage with sum 45 contains all digits 1:9",
+        "input": "45 9",
+        "expected_output": "1 2 3 4 5 6 7 8 9",
+        "actual_output": "1 2 3 4 5 6 7 8 9",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "Cage with only 1 possible combination",
+        "input": "7 3",
+        "expected_output": "1 2 4",
+        "actual_output": "1 2 4",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "Cage with several combinations",
+        "input": "10 2",
+        "expected_output": "1 9\n2 8\n3 7\n4 6",
+        "actual_output": "1 9\n2 8\n3 7\n4 6",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "Cage with several combinations that is restricted",
+        "input": "10 2 1 4",
+        "expected_output": "2 8\n3 7",
+        "actual_output": "2 8\n3 7",
+        "returncode": 0,
+        "passed": true
+      }
+    ]
+  },
+  "construct_verification": {
+    "chosen_construct": "Record/field splitting and dynamic field-stack reconstruction (`NF = 0`, `NF++`, `$NF = ...`, `print`, `NF--`)",
+    "all_required_patterns_present": true,
+    "pattern_checks": {
+      "record_reset_NF_eq_0_before_recursion": true,
+      "NF_increment_in_generate_recursive": true,
+      "dollar_NF_assign_remainingSum_in_generate_recursive": true,
+      "dollar_NF_assign_digit_in_generate_recursive": true,
+      "bare_print_in_generate_recursive": true,
+      "NF_decrement_in_generate_recursive": true,
+      "membership_in_ExcludedDigits_in_generate_recursive": true,
+      "for_in_traversal_present_anywhere": false,
+      "local_params_declared_in_generate_recursive": true
+    }
+  },
+  "micro_examples": [
+    {
+      "id": "micro_example_1",
+      "title": "Micro-example 1: Using `NF` and `$NF` as a backtracking digit stack (`NF = 0`, `NF++`, `$NF = ...`, `NF--`)",
+      "stdin": "7 3",
+      "program": "{\n    sum = $1; size = $2\n    NF = 0\n    NF++; $NF = 1\n    NF++; $NF = 2\n    NF++; $NF = 4\n    print \"depth=\" NF \": [\" $0 \"]\"\n    NF--\n    $NF = 3\n    print \"backtrack depth=\" NF \": [\" $0 \"]\"\n}",
+      "expected_output": "depth=3: [1 2 4]\nbacktrack depth=2: [1 3]",
+      "gawk_actual_output": "depth=3: [1 2 4]\nbacktrack depth=2: [1 3]",
+      "awk_actual_output": "depth=3: [1 2 4]\nbacktrack depth=2: [1 3]",
+      "gawk_returncode": 0,
+      "awk_returncode": 0,
+      "matches_expected": true
+    },
+    {
+      "id": "micro_example_2",
+      "title": "Micro-example 2 (Pitfall): Omitting `NF = 0` before `NF++` / `$NF` leaves input fields in `$0`",
+      "stdin": "7 3",
+      "program": "{\n    sum = $1; size = $2\n    # Pitfall: NF is still 2 from the input record \"7 3\" because NF = 0 was omitted\n    NF++; $NF = 1\n    NF++; $NF = 2\n    NF++; $NF = 4\n    print \"depth=\" NF \": [\" $0 \"]\"\n}",
+      "expected_output": "depth=5: [7 3 1 2 4]",
+      "gawk_actual_output": "depth=5: [7 3 1 2 4]",
+      "awk_actual_output": "depth=5: [7 3 1 2 4]",
+      "gawk_returncode": 0,
+      "awk_returncode": 0,
+      "matches_expected": true
+    }
+  ]
+}
