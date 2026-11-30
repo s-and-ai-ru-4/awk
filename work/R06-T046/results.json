@@ -1,0 +1,145 @@
+{
+  "task": "R06-T046",
+  "exercise": "exercises/practice/word-count",
+  "resolved_paths": {
+    "solution": "word-count.awk",
+    "test": "test-word-count.bats",
+    "example": ".meta/example.awk"
+  },
+  "validation": {
+    "reference_exit_code": 0,
+    "reference_executed_cases": 14,
+    "reference_case_names": [
+      "count one word",
+      "count one of each word",
+      "multiple occurrences of a word",
+      "handles cramped lists",
+      "handles expanded lists",
+      "ignore punctuation",
+      "include numbers",
+      "normalize case",
+      "with apostrophes",
+      "with quotations",
+      "substrings from the beginning",
+      "multiple spaces not detected as a word",
+      "alternating word separators not detected as a word",
+      "quotation for word with apostrophe"
+    ],
+    "alternate_exit_code": 0,
+    "alternate_executed_cases": 14,
+    "alternate_case_names": [
+      "count one word",
+      "count one of each word",
+      "multiple occurrences of a word",
+      "handles cramped lists",
+      "handles expanded lists",
+      "ignore punctuation",
+      "include numbers",
+      "normalize case",
+      "with apostrophes",
+      "with quotations",
+      "substrings from the beginning",
+      "multiple spaces not detected as a word",
+      "alternating word separators not detected as a word",
+      "quotation for word with apostrophe"
+    ]
+  },
+  "case_results": {
+    "reference": [
+      {
+        "name": "count one word",
+        "input": "word",
+        "expected": {
+          "word": 1
+        },
+        "actual": {
+          "word": 1
+        }
+      },
+      {
+        "name": "count one of each word",
+        "input": "one of each",
+        "expected": {
+          "one": 1,
+          "of": 1,
+          "each": 1
+        },
+        "actual": {
+          "each": 1,
+          "of": 1,
+          "one": 1
+        }
+      },
+      {
+        "name": "multiple occurrences of a word",
+        "input": "one fish two fish red fish blue fish",
+        "expected": {
+          "one": 1,
+          "fish": 4,
+          "two": 1,
+          "red": 1,
+          "blue": 1
+        },
+        "actual": {
+          "red": 1,
+          "two": 1,
+          "fish": 4,
+          "blue": 1,
+          "one": 1
+        }
+      }
+    ],
+    "alternate": [
+      {
+        "name": "count one word",
+        "input": "word",
+        "expected": {
+          "word": 1
+        },
+        "actual": {
+          "word": 1
+        }
+      },
+      {
+        "name": "count one of each word",
+        "input": "one of each",
+        "expected": {
+          "one": 1,
+          "of": 1,
+          "each": 1
+        },
+        "actual": {
+          "each": 1,
+          "of": 1,
+          "one": 1
+        }
+      },
+      {
+        "name": "multiple occurrences of a word",
+        "input": "one fish two fish red fish blue fish",
+        "expected": {
+          "one": 1,
+          "fish": 4,
+          "two": 1,
+          "red": 1,
+          "blue": 1
+        },
+        "actual": {
+          "red": 1,
+          "two": 1,
+          "fish": 4,
+          "blue": 1,
+          "one": 1
+        }
+      }
+    ]
+  },
+  "learner_stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+  "tool_versions": {
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.8.2",
+    "python": "Python 3.14.7"
+  }
+}
