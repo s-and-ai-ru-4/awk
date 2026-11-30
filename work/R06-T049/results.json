@@ -1,0 +1,98 @@
+{
+  "task": "R06-T049",
+  "exercise": "exercises/practice/yacht",
+  "resolved_paths": {
+    "solution": "yacht.awk",
+    "test": "test-yacht.bats",
+    "example": ".meta/example.awk"
+  },
+  "success_scenario": {
+    "validator_exit_code": 0,
+    "executed_cases": 29,
+    "executed_case_names": [
+      "Yacht",
+      "Not Yacht",
+      "Ones",
+      "Ones, out of order",
+      "No ones",
+      "Twos",
+      "Fours",
+      "Yacht counted as threes",
+      "Yacht of 3s counted as fives",
+      "Fives",
+      "Sixes",
+      "Full house two small, three big",
+      "Full house three small, two big",
+      "Two pair is not a full house",
+      "Four of a kind is not a full house",
+      "Yacht is not a full house",
+      "Four of a Kind",
+      "Yacht can be scored as Four of a Kind",
+      "Full house is not Four of a Kind",
+      "Little Straight",
+      "Little Straight as Big Straight",
+      "Four in order but not a little straight",
+      "No pairs but not a little straight",
+      "Minimum is 1, maximum is 5, but not a little straight",
+      "Big Straight",
+      "Big Straight as little straight",
+      "No pairs but not a big straight",
+      "Choice",
+      "Yacht as choice"
+    ],
+    "resolved_paths": {
+      "solution": "yacht.awk",
+      "test": "test-yacht.bats",
+      "example": ".meta/example.awk"
+    },
+    "learner_stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+  },
+  "named_case_results": [
+    {
+      "name": "Yacht",
+      "input": "5,5,5,5,5,yacht",
+      "expected": "50",
+      "actual": "50"
+    },
+    {
+      "name": "Not Yacht",
+      "input": "1,3,3,2,5,yacht",
+      "expected": "0",
+      "actual": "0"
+    },
+    {
+      "name": "Ones",
+      "input": "1,1,1,3,5,ones",
+      "expected": "3",
+      "actual": "3"
+    }
+  ],
+  "failure_scenarios": [
+    {
+      "scenario": "failing-reference",
+      "expected_to_fail": true,
+      "exit_code": 1,
+      "failure": "Yacht reference check failed: Validator exited 1:\nProcessing yacht\n1..29\nnot ok 1 Yacht\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 10)\n#   `assert_output 50' failed\n#\n# -- output differs --\n# expected : 50\n# actual   : 0\n# --\n#\nok 2 Not Yacht\nnot ok 3 Ones\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 24)\n#   `assert_output 3' failed\n#\n# -- output differs --\n# expected : 3\n# actual   : 0\n# --\n#\nnot ok 4 Ones, out of order\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 31)\n#   `assert_output 3' failed\n#\n# -- output differs --\n# expected : 3\n# actual   : 0\n# --\n#\nok 5 No ones\nnot ok 6 Twos\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 45)\n#   `assert_output 2' failed\n#\n# -- output differs --\n# expected : 2\n# actual   : 0\n# --\n#\nnot ok 7 Fours\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 52)\n#   `assert_output 8' failed\n#\n# -- output differs --\n# expected : 8\n# actual   : 0\n# --\n#\nnot ok 8 Yacht counted as threes\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 59)\n#   `assert_output 15' failed\n#\n# -- output differs --\n# expected : 15\n# actual   : 0\n# --\n#\nok 9 Yacht of 3s counted as fives\nnot ok 10 Fives\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 73)\n#   `assert_output 10' failed\n#\n# -- output differs --\n# expected : 10\n# actual   : 0\n# --\n#\nnot ok 11 Sixes\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 80)\n#   `assert_output 6' failed\n#\n# -- output differs --\n# expected : 6\n# actual   : 0\n# --\n#\nnot ok 12 Full house two small, three big\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 87)\n#   `assert_output 16' failed\n#\n# -- output differs --\n# expected : 16\n# actual   : 0\n# --\n#\nnot ok 13 Full house three small, two big\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 94)\n#   `assert_output 19' failed\n#\n# -- output differs --\n# expected : 19\n# actual   : 0\n# --\n#\nok 14 Two pair is not a full house\nok 15 Four of a kind is not a full house\nok 16 Yacht is not a full house\nnot ok 17 Four of a Kind\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 122)\n#   `assert_output 24' failed\n#\n# -- output differs --\n# expected : 24\n# actual   : 0\n# --\n#\nnot ok 18 Yacht can be scored as Four of a Kind\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 129)\n#   `assert_output 12' failed\n#\n# -- output differs --\n# expected : 12\n# actual   : 0\n# --\n#\nok 19 Full house is not Four of a Kind\nnot ok 20 Little Straight\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 143)\n#   `assert_output 30' failed\n#\n# -- output differs --\n# expected : 30\n# actual   : 0\n# --\n#\nok 21 Little Straight as Big Straight\nok 22 Four in order but not a little straight\nok 23 No pairs but not a little straight\nok 24 Minimum is 1, maximum is 5, but not a little straight\nnot ok 25 Big Straight\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 178)\n#   `assert_output 30' failed\n#\n# -- output differs --\n# expected : 30\n# actual   : 0\n# --\n#\nok 26 Big Straight as little straight\nok 27 No pairs but not a big straight\nnot ok 28 Choice\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 199)\n#   `assert_output 23' failed\n#\n# -- output differs --\n# expected : 23\n# actual   : 0\n# --\n#\nnot ok 29 Yacht as choice\n# (from function `assert_output' in file bats-extra.bash, line 394,\n#  in test file test-yacht.bats, line 206)\n#   `assert_output 10' failed\n#\n# -- output differs --\n# expected : 10\n# actual   : 0\n# --\n#",
+      "learner_stub_unchanged": true
+    },
+    {
+      "scenario": "empty-selection",
+      "expected_to_fail": true,
+      "exit_code": 1,
+      "failure": "Yacht reference check failed: Zero executed Bats tests",
+      "learner_stub_unchanged": true
+    }
+  ],
+  "learner_stub_sha256_before_and_after": {
+    "before": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "after": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+  },
+  "temporary_files_cleaned": true,
+  "tool_versions": {
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.8.2",
+    "python": "Python 3.14.7"
+  }
+}
