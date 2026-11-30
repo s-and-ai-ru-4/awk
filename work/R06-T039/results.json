@@ -1,0 +1,173 @@
+{
+  "checks": [
+    {
+      "actual": [],
+      "check": "reference passes all enabled cases incl. sums 12/108/1000",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "check": "real reference: exit status 0",
+      "expected": 0,
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "real reference: temporary files cleaned up",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "check": "real reference: learner hashes identical before/after",
+      "expected": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "ok": true
+    },
+    {
+      "actual": 7,
+      "check": "real reference: reports the real case count",
+      "expected": 7,
+      "ok": true
+    },
+    {
+      "actual": [
+        "no matching triplets for 1001",
+        "returns all matching triplets",
+        "several matching triplets",
+        "triplets for large number",
+        "triplets whose sum is 1000",
+        "triplets whose sum is 108",
+        "triplets whose sum is 12"
+      ],
+      "check": "real reference: named cases passed",
+      "expected": [
+        "triplets whose sum is 12",
+        "triplets whose sum is 108",
+        "triplets whose sum is 1000"
+      ],
+      "ok": true
+    },
+    {
+      "actual": 1,
+      "check": "failing reference: exit status 1",
+      "expected": 1,
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "failing reference: temporary files cleaned up",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "check": "failing reference: learner hashes identical before/after",
+      "expected": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "ok": true
+    },
+    {
+      "actual": [
+        "triplets whose sum is 108",
+        "triplets whose sum is 1000",
+        "no matching triplets for 1001",
+        "returns all matching triplets",
+        "several matching triplets",
+        "triplets for large number"
+      ],
+      "check": "failing reference: assertion failures are reported",
+      "expected": "> 0 failed",
+      "ok": true
+    },
+    {
+      "actual": 3,
+      "check": "empty test selection: exit status 3",
+      "expected": 3,
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "empty test selection: temporary files cleaned up",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "check": "empty test selection: learner hashes identical before/after",
+      "expected": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "check": "empty test selection: zero executed cases reported",
+      "expected": 0,
+      "ok": true
+    },
+    {
+      "actual": 130,
+      "check": "interrupted run: exit status 130",
+      "expected": 130,
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "interrupted run: temporary files cleaned up",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "check": "interrupted run: learner hashes identical before/after",
+      "expected": {
+        "exercises/practice/pythagorean-triplet/pythagorean-triplet.awk": "aa5bef622934d09f48aae2b27af585b130a1f29aa51242b54c05f548f3122217",
+        "exercises/practice/pythagorean-triplet/test-pythagorean-triplet.bats": "3158fc8b8e0950928aae62983d9c3c89d45b0a217e4ca240c59bcd3794d829b4"
+      },
+      "ok": true
+    },
+    {
+      "actual": {
+        "returncode": 1,
+        "stderr": "Implement this solution",
+        "unsolved": true
+      },
+      "check": "learner stub is still unsolved",
+      "expected": true,
+      "ok": true
+    }
+  ],
+  "summary": {
+    "failed": 0,
+    "total": 18
+  },
+  "task": "R06-T039",
+  "tool_versions": {
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "bats": "Bats 1.14.0",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "git_head": "49e766fe01a48d10c55a6623c23b3986b2a5423c",
+    "jq": "jq-1.7.1-apple",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "python": "3.14.6"
+  }
+}
