@@ -1,0 +1,88 @@
+{
+  "after": {
+    "command": "bin/validate_one_exercise exercises/practice/eliuds-eggs",
+    "executed": 4,
+    "failed": 0,
+    "filter": null,
+    "passed": 4,
+    "plan": 4,
+    "reference": "exercises/practice/eliuds-eggs/.meta/example.awk",
+    "returncode": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "0 eggs",
+        "number": 1,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "1 egg",
+        "number": 2,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "4 eggs",
+        "number": 3,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "13 eggs",
+        "number": 4,
+        "skipped": false,
+        "status": "ok"
+      }
+    ]
+  },
+  "before": {
+    "command": "bin/validate_one_exercise exercises/practice/eliuds-eggs",
+    "executed": 4,
+    "failed": 0,
+    "filter": null,
+    "passed": 4,
+    "plan": 4,
+    "reference": "work/R06-T044/example.before.awk",
+    "returncode": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "0 eggs",
+        "number": 1,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "1 egg",
+        "number": 2,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "4 eggs",
+        "number": 3,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "13 eggs",
+        "number": 4,
+        "skipped": false,
+        "status": "ok"
+      }
+    ]
+  },
+  "zero_tests": {
+    "command": "bin/validate_one_exercise exercises/practice/eliuds-eggs",
+    "executed": 0,
+    "failed": 0,
+    "filter": "^no such test$",
+    "passed": 0,
+    "plan": 0,
+    "reference": "exercises/practice/eliuds-eggs/.meta/example.awk",
+    "returncode": 1,
+    "skipped": 0,
+    "tests": []
+  }
+}
