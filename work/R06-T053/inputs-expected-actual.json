@@ -1,0 +1,92 @@
+{
+  "mutant_change": {
+    "from": "return num ~ /^[+-]?[[:digit:]]+$/",
+    "to": "return num ~ /^[[:digit:]]+$/"
+  },
+  "rejecting_case": {
+    "name": "just a negative number",
+    "uuid": "607c08ee-2241-4288-916d-dae5455c87e6"
+  },
+  "probes": [
+    {
+      "label": "just a number",
+      "input": "What is 5?",
+      "expected": {
+        "returncode": 0,
+        "stdout": "5",
+        "stderr": ""
+      },
+      "original": {
+        "returncode": 0,
+        "stdout": "5",
+        "stderr": ""
+      },
+      "mutant": {
+        "returncode": 0,
+        "stdout": "5",
+        "stderr": ""
+      },
+      "mutant_rejected": false
+    },
+    {
+      "label": "just a zero",
+      "input": "What is 0?",
+      "expected": {
+        "returncode": 0,
+        "stdout": "0",
+        "stderr": ""
+      },
+      "original": {
+        "returncode": 0,
+        "stdout": "0",
+        "stderr": ""
+      },
+      "mutant": {
+        "returncode": 0,
+        "stdout": "0",
+        "stderr": ""
+      },
+      "mutant_rejected": false
+    },
+    {
+      "label": "just a negative number",
+      "input": "What is -123?",
+      "expected": {
+        "returncode": 0,
+        "stdout": "-123",
+        "stderr": ""
+      },
+      "original": {
+        "returncode": 0,
+        "stdout": "-123",
+        "stderr": ""
+      },
+      "mutant": {
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "syntax error"
+      },
+      "mutant_rejected": true
+    },
+    {
+      "label": "smallest rejecting input",
+      "input": "What is -1?",
+      "expected": {
+        "returncode": 0,
+        "stdout": "-1",
+        "stderr": ""
+      },
+      "original": {
+        "returncode": 0,
+        "stdout": "-1",
+        "stderr": ""
+      },
+      "mutant": {
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "syntax error"
+      },
+      "mutant_rejected": true
+    }
+  ]
+}

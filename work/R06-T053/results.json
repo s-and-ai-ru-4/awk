@@ -1,0 +1,169 @@
+{
+  "task": "R06-T053",
+  "timestamp_utc": "2026-11-30T19:31:28+00:00",
+  "exercise": "exercises/practice/wordy",
+  "resolved_paths": {
+    "config": "exercises/practice/wordy/.meta/config.json",
+    "solution": "exercises/practice/wordy/wordy.awk",
+    "test": "exercises/practice/wordy/test-wordy.bats",
+    "example": "exercises/practice/wordy/.meta/example.awk"
+  },
+  "enabled_tests_toml_count": 27,
+  "reference_run": {
+    "returncode": 0,
+    "executed_cases": 29,
+    "planned_cases": 29,
+    "passed_cases": 29,
+    "failed_cases": 0,
+    "anchored_cases_passed": [
+      "just a number",
+      "just a zero",
+      "just a negative number"
+    ]
+  },
+  "mutant_run": {
+    "change": {
+      "from": "return num ~ /^[+-]?[[:digit:]]+$/",
+      "to": "return num ~ /^[[:digit:]]+$/"
+    },
+    "returncode": 1,
+    "executed_cases": 29,
+    "passed_cases": 20,
+    "failed_cases": 9,
+    "failed_names": [
+      "just a negative number",
+      "addition with negative numbers",
+      "subtraction",
+      "multiplication",
+      "division",
+      "addition and subtraction",
+      "multiple multiplication",
+      "addition and multiplication",
+      "multiple division"
+    ],
+    "rejecting_case": "just a negative number",
+    "rejecting_uuid": "607c08ee-2241-4288-916d-dae5455c87e6"
+  },
+  "direct_probes": [
+    {
+      "label": "just a number",
+      "input": "What is 5?",
+      "expected": {
+        "returncode": 0,
+        "stdout": "5",
+        "stderr": ""
+      },
+      "original": {
+        "returncode": 0,
+        "stdout": "5",
+        "stderr": ""
+      },
+      "mutant": {
+        "returncode": 0,
+        "stdout": "5",
+        "stderr": ""
+      },
+      "mutant_rejected": false
+    },
+    {
+      "label": "just a zero",
+      "input": "What is 0?",
+      "expected": {
+        "returncode": 0,
+        "stdout": "0",
+        "stderr": ""
+      },
+      "original": {
+        "returncode": 0,
+        "stdout": "0",
+        "stderr": ""
+      },
+      "mutant": {
+        "returncode": 0,
+        "stdout": "0",
+        "stderr": ""
+      },
+      "mutant_rejected": false
+    },
+    {
+      "label": "just a negative number",
+      "input": "What is -123?",
+      "expected": {
+        "returncode": 0,
+        "stdout": "-123",
+        "stderr": ""
+      },
+      "original": {
+        "returncode": 0,
+        "stdout": "-123",
+        "stderr": ""
+      },
+      "mutant": {
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "syntax error"
+      },
+      "mutant_rejected": true
+    },
+    {
+      "label": "smallest rejecting input",
+      "input": "What is -1?",
+      "expected": {
+        "returncode": 0,
+        "stdout": "-1",
+        "stderr": ""
+      },
+      "original": {
+        "returncode": 0,
+        "stdout": "-1",
+        "stderr": ""
+      },
+      "mutant": {
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "syntax error"
+      },
+      "mutant_rejected": true
+    }
+  ],
+  "stub": {
+    "stub_path": "exercises/practice/wordy/wordy.awk",
+    "stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "bats_returncode": 1,
+    "still_unsolved": true
+  },
+  "docs": {
+    "maintenance_doc": "docs/maintenance/wordy.md",
+    "hints_doc": "exercises/practice/wordy/.docs/hints.md"
+  },
+  "failure_guards": [
+    {
+      "guard": "zero_test_tap",
+      "rejected": true,
+      "reason": "Zero-test run detected (TAP plan 1..0)"
+    },
+    {
+      "guard": "assertion_failure_tap",
+      "rejected": true,
+      "reason": "Test assertions failed: ['just a negative number']"
+    },
+    {
+      "guard": "non_zero_child_exit",
+      "rejected": true
+    },
+    {
+      "guard": "formatting_only_mutation_rejected",
+      "rejected": true
+    }
+  ],
+  "tool_versions": {
+    "python3": "3.14.5",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.7.1-apple",
+    "git": "git version 2.55.0",
+    "configlet": "4.0.3"
+  },
+  "status": "PASS"
+}
