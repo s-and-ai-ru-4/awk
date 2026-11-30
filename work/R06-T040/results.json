@@ -1,0 +1,181 @@
+{
+  "checks": [
+    {
+      "actual": [],
+      "check": "reference passes all enabled cases incl. the three named ones",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": [
+        "child exit status 1",
+        "zero tests executed"
+      ],
+      "check": "zero-test run is rejected",
+      "expected": "zero tests executed",
+      "ok": true
+    },
+    {
+      "actual": {
+        "exit": 0,
+        "len": "1",
+        "output": "1",
+        "stdin": "1"
+      },
+      "check": "hint row 'slices of one from one' matches test input/output exactly",
+      "expected": {
+        "len": "1",
+        "output": "1",
+        "partial": false,
+        "stdin": "1",
+        "success": true
+      },
+      "ok": true
+    },
+    {
+      "actual": {
+        "rc": 0,
+        "stderr": "",
+        "stdout": "1"
+      },
+      "check": "reference reproduces 'slices of one from one'",
+      "expected": "1",
+      "ok": true
+    },
+    {
+      "actual": {
+        "exit": 0,
+        "len": "1",
+        "output": "1 2",
+        "stdin": "12"
+      },
+      "check": "hint row 'slices of one from two' matches test input/output exactly",
+      "expected": {
+        "len": "1",
+        "output": "1 2",
+        "partial": false,
+        "stdin": "12",
+        "success": true
+      },
+      "ok": true
+    },
+    {
+      "actual": {
+        "rc": 0,
+        "stderr": "",
+        "stdout": "1 2"
+      },
+      "check": "reference reproduces 'slices of one from two'",
+      "expected": "1 2",
+      "ok": true
+    },
+    {
+      "actual": {
+        "exit": 0,
+        "len": "2",
+        "output": "35",
+        "stdin": "35"
+      },
+      "check": "hint row 'slices of two' matches test input/output exactly",
+      "expected": {
+        "len": "2",
+        "output": "35",
+        "partial": false,
+        "stdin": "35",
+        "success": true
+      },
+      "ok": true
+    },
+    {
+      "actual": {
+        "rc": 0,
+        "stderr": "",
+        "stdout": "35"
+      },
+      "check": "reference reproduces 'slices of two'",
+      "expected": "35",
+      "ok": true
+    },
+    {
+      "actual": {
+        "slices of one from one": [
+          "1"
+        ],
+        "slices of one from two": [
+          "1",
+          "2"
+        ],
+        "slices of two": [
+          "35"
+        ]
+      },
+      "check": "hint rows agree with canonical-data.json",
+      "expected": "match",
+      "ok": true
+    },
+    {
+      "actual": [
+        "series cannot be empty",
+        "slice length cannot be greater than series length",
+        "slice length cannot be negative",
+        "slice length cannot be zero"
+      ],
+      "check": "decision-table error messages == messages asserted by the tests",
+      "expected": [
+        "series cannot be empty",
+        "slice length cannot be greater than series length",
+        "slice length cannot be negative",
+        "slice length cannot be zero"
+      ],
+      "ok": true
+    },
+    {
+      "actual": true,
+      "check": "hint states what is unspecified",
+      "expected": "explicit statement",
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "hint imposes no extra exception, coercion or ordering rule",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": {
+        "returncode": 1,
+        "stderr": "Implement this solution",
+        "unsolved": true
+      },
+      "check": "learner stub is still unsolved",
+      "expected": true,
+      "ok": true
+    },
+    {
+      "actual": {
+        "exercises/practice/series/series.awk": "4f1adfbd1f571625e23dc26951dcaca9c3bfa1f5ef0cf161b6f6593814d9ab5f",
+        "exercises/practice/series/test-series.bats": "6aeab597903fc121270f5b9987b20d15850f0121aa350d1941873d0c57fb4a69"
+      },
+      "check": "learner files unchanged (sha256)",
+      "expected": {
+        "exercises/practice/series/series.awk": "4f1adfbd1f571625e23dc26951dcaca9c3bfa1f5ef0cf161b6f6593814d9ab5f",
+        "exercises/practice/series/test-series.bats": "6aeab597903fc121270f5b9987b20d15850f0121aa350d1941873d0c57fb4a69"
+      },
+      "ok": true
+    }
+  ],
+  "summary": {
+    "failed": 0,
+    "total": 14
+  },
+  "task": "R06-T040",
+  "tool_versions": {
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "bats": "Bats 1.14.0",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "git_head": "49e766fe01a48d10c55a6623c23b3986b2a5423c",
+    "jq": "jq-1.7.1-apple",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "python": "3.14.6"
+  }
+}

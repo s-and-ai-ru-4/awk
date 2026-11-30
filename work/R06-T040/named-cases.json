@@ -1,0 +1,102 @@
+[
+  {
+    "canonical": {
+      "description": "slices of one from one",
+      "expected": [
+        "1"
+      ],
+      "input": {
+        "series": "1",
+        "sliceLength": 1
+      },
+      "property": "slices",
+      "uuid": "7ae7a46a-d992-4c2a-9c15-a112d125ebad"
+    },
+    "case": "slices of one from one",
+    "hint_row": {
+      "exit": 0,
+      "len": "1",
+      "output": "1",
+      "stdin": "1"
+    },
+    "reference": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "1"
+    },
+    "test": {
+      "len": "1",
+      "output": "1",
+      "partial": false,
+      "stdin": "1",
+      "success": true
+    }
+  },
+  {
+    "canonical": {
+      "description": "slices of one from two",
+      "expected": [
+        "1",
+        "2"
+      ],
+      "input": {
+        "series": "12",
+        "sliceLength": 1
+      },
+      "property": "slices",
+      "uuid": "3143b71d-f6a5-4221-aeae-619f906244d2"
+    },
+    "case": "slices of one from two",
+    "hint_row": {
+      "exit": 0,
+      "len": "1",
+      "output": "1 2",
+      "stdin": "12"
+    },
+    "reference": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "1 2"
+    },
+    "test": {
+      "len": "1",
+      "output": "1 2",
+      "partial": false,
+      "stdin": "12",
+      "success": true
+    }
+  },
+  {
+    "canonical": {
+      "description": "slices of two",
+      "expected": [
+        "35"
+      ],
+      "input": {
+        "series": "35",
+        "sliceLength": 2
+      },
+      "property": "slices",
+      "uuid": "dbb68ff5-76c5-4ccd-895a-93dbec6d5805"
+    },
+    "case": "slices of two",
+    "hint_row": {
+      "exit": 0,
+      "len": "2",
+      "output": "35",
+      "stdin": "35"
+    },
+    "reference": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "35"
+    },
+    "test": {
+      "len": "2",
+      "output": "35",
+      "partial": false,
+      "stdin": "35",
+      "success": true
+    }
+  }
+]
