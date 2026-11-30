@@ -1,0 +1,83 @@
+{
+  "task": "R06-T045",
+  "exercise": "exercises/practice/space-age",
+  "resolved_paths": {
+    "solution": "space-age.awk",
+    "test": "test-space-age.bats",
+    "example": ".meta/example.awk"
+  },
+  "validator_exit_code": 0,
+  "executed_bats_tests": 9,
+  "passed_test_names": [
+    "age on Earth",
+    "age on Jupiter",
+    "age on Mars",
+    "age on Mercury",
+    "age on Neptune",
+    "age on Saturn",
+    "age on Uranus",
+    "age on Venus",
+    "invalid planet causes error"
+  ],
+  "tool_versions": {
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "python3": "Python 3.14.7",
+    "jq": "jq-1.8.2"
+  },
+  "baseline_empty_gawk_median_ms": 5.0201,
+  "measurements": [
+    {
+      "case": "age on Earth",
+      "input": "Earth 1000000000",
+      "expected": "31.69",
+      "actual": "31.69",
+      "executed_awk_ops": 13,
+      "repetitions": 5,
+      "timings_ms": [
+        5.3425,
+        4.8988,
+        5.3091,
+        5.2941,
+        5.3618
+      ],
+      "median_total_ms": 5.3091,
+      "estimated_net_over_empty_gawk_ms": 0.289
+    },
+    {
+      "case": "age on Mercury",
+      "input": "Mercury 2134835688",
+      "expected": "280.88",
+      "actual": "280.88",
+      "executed_awk_ops": 13,
+      "repetitions": 5,
+      "timings_ms": [
+        5.2439,
+        5.197,
+        5.2861,
+        5.2812,
+        5.2961
+      ],
+      "median_total_ms": 5.2812,
+      "estimated_net_over_empty_gawk_ms": 0.2611
+    },
+    {
+      "case": "age on Venus",
+      "input": "Venus 189839836",
+      "expected": "9.78",
+      "actual": "9.78",
+      "executed_awk_ops": 13,
+      "repetitions": 5,
+      "timings_ms": [
+        5.2448,
+        5.4454,
+        5.3118,
+        5.4564,
+        5.4866
+      ],
+      "median_total_ms": 5.4454,
+      "estimated_net_over_empty_gawk_ms": 0.4253
+    }
+  ]
+}

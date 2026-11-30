@@ -1,3 +1,9 @@
+# Complexity & Invariant:
+# - Time: O(1) per record; Space: O(1) auxiliary memory.
+# - Domain bound: Fixed 8-planet associative array (earth_ratio) initialized once in BEGIN (9 assignments),
+#   followed by 1 hash lookup, 2 floating-point divisions, and 1 printf per valid input record (13 AWK ops total).
+# - Invariant: Every valid planet key in earth_ratio maps to a strictly positive orbital period ratio in Earth years
+#   (relative to 31,557,600 seconds), ensuring division is well-defined and total work is independent of age magnitude.
 BEGIN {
     seconds_per_earth_year = 31557600
 
