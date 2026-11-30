@@ -1,0 +1,15 @@
+Processing two-fer
+1..4
+ok 1 no file given
+not ok 2 empty file given
+# (from function `assert_output' in file bats-extra.bash, line 394,
+#  in test file test-two-fer.bats, line 39)
+#   `assert_output "One for you, one for me."' failed
+#
+# -- output differs --
+# expected : One for you, one for me.
+# actual   : One for , one for me.
+# --
+#
+ok 3 a name given
+ok 4 name with a space

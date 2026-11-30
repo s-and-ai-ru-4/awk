@@ -1,0 +1,37 @@
+[
+  {
+    "expected": "One for you, one for me.",
+    "input": "no input (/dev/null)",
+    "mutant": "One for you, one for me.",
+    "original": "One for you, one for me.",
+    "stdin": null
+  },
+  {
+    "expected": "One for you, one for me.",
+    "input": "0-byte input",
+    "mutant": "One for you, one for me.",
+    "original": "One for you, one for me.",
+    "stdin": ""
+  },
+  {
+    "expected": "One for you, one for me.",
+    "input": "one blank line",
+    "mutant": "One for , one for me.",
+    "original": "One for you, one for me.",
+    "stdin": "\n"
+  },
+  {
+    "expected": "One for Alice, one for me.",
+    "input": "Alice",
+    "mutant": "One for Alice, one for me.",
+    "original": "One for Alice, one for me.",
+    "stdin": "Alice\n"
+  },
+  {
+    "expected": "One for Mary Ann, one for me.",
+    "input": "Mary Ann",
+    "mutant": "One for Mary Ann, one for me.",
+    "original": "One for Mary Ann, one for me.",
+    "stdin": "Mary Ann\n"
+  }
+]

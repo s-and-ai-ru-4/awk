@@ -1,0 +1,76 @@
+{
+  "mutant": {
+    "command": "bin/validate_one_exercise exercises/practice/two-fer",
+    "executed": 4,
+    "failed": 1,
+    "filter": null,
+    "passed": 3,
+    "plan": 4,
+    "reference": "work/R06-T043/mutant.awk",
+    "returncode": 1,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "no file given",
+        "number": 1,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "empty file given",
+        "number": 2,
+        "skipped": false,
+        "status": "not ok"
+      },
+      {
+        "name": "a name given",
+        "number": 3,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "name with a space",
+        "number": 4,
+        "skipped": false,
+        "status": "ok"
+      }
+    ]
+  },
+  "reference": {
+    "command": "bin/validate_one_exercise exercises/practice/two-fer",
+    "executed": 4,
+    "failed": 0,
+    "filter": null,
+    "passed": 4,
+    "plan": 4,
+    "reference": "exercises/practice/two-fer/.meta/example.awk",
+    "returncode": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "no file given",
+        "number": 1,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "empty file given",
+        "number": 2,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "a name given",
+        "number": 3,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "name with a space",
+        "number": 4,
+        "skipped": false,
+        "status": "ok"
+      }
+    ]
+  }
+}

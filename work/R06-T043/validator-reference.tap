@@ -1,0 +1,6 @@
+Processing two-fer
+1..4
+ok 1 no file given
+ok 2 empty file given
+ok 3 a name given
+ok 4 name with a space

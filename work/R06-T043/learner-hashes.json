@@ -1,0 +1,10 @@
+{
+  "after": {
+    "exercises/practice/two-fer/test-two-fer.bats": "1e9ec859e16947826753bcbb69d16cdc314d5641102ae21962d511991124f72b",
+    "exercises/practice/two-fer/two-fer.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+  },
+  "before": {
+    "exercises/practice/two-fer/test-two-fer.bats": "1e9ec859e16947826753bcbb69d16cdc314d5641102ae21962d511991124f72b",
+    "exercises/practice/two-fer/two-fer.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "checks": [
+    {
+      "actual": [],
+      "check": "reference passes all enabled cases incl. named cases",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": [
+        "child exit status 1",
+        "zero tests executed"
+      ],
+      "check": "zero-test run is rejected",
+      "expected": "zero tests executed",
+      "ok": true
+    },
+    {
+      "actual": "different",
+      "check": "mutant differs from reference beyond whitespace",
+      "expected": "different token stream",
+      "ok": true
+    },
+    {
+      "actual": 1,
+      "check": "mutant run exits non-zero",
+      "expected": "!= 0",
+      "ok": true
+    },
+    {
+      "actual": [
+        "empty file given"
+      ],
+      "check": "mutant is rejected by exactly 'empty file given'",
+      "expected": [
+        "empty file given"
+      ],
+      "ok": true
+    },
+    {
+      "actual": 4,
+      "check": "mutant run still executed every case",
+      "expected": 4,
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "original matches the contract on every input",
+      "expected": "all equal",
+      "ok": true
+    },
+    {
+      "actual": [
+        "one blank line"
+      ],
+      "check": "only the blank-line input separates original and mutant",
+      "expected": [
+        "one blank line"
+      ],
+      "ok": true
+    },
+    {
+      "actual": [
+        "One for you, one for me.",
+        "One for , one for me."
+      ],
+      "check": "smallest rejecting input is one byte (0 bytes does not reject)",
+      "expected": "0-byte passes, 1-byte '\\n' rejects",
+      "ok": true
+    },
+    {
+      "actual": true,
+      "check": "hint explains blank-line contract with a diagnostic input",
+      "expected": "diagnostic + explanation",
+      "ok": true
+    },
+    {
+      "actual": "ok",
+      "check": "hint does not publish the reference solution",
+      "expected": "no solution code",
+      "ok": true
+    },
+    {
+      "actual": "all present",
+      "check": "docs/maintenance/two-fer.md records mutant, test id and behaviour",
+      "expected": [
+        "{name = $0}",
+        "NF",
+        "empty file given",
+        "#2",
+        "One for , one for me."
+      ],
+      "ok": true
+    },
+    {
+      "actual": {
+        "returncode": 1,
+        "stderr": "Implement this solution",
+        "unsolved": true
+      },
+      "check": "learner stub is still unsolved",
+      "expected": true,
+      "ok": true
+    },
+    {
+      "actual": {
+        "exercises/practice/two-fer/test-two-fer.bats": "1e9ec859e16947826753bcbb69d16cdc314d5641102ae21962d511991124f72b",
+        "exercises/practice/two-fer/two-fer.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+      },
+      "check": "learner files unchanged (sha256)",
+      "expected": {
+        "exercises/practice/two-fer/test-two-fer.bats": "1e9ec859e16947826753bcbb69d16cdc314d5641102ae21962d511991124f72b",
+        "exercises/practice/two-fer/two-fer.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+      },
+      "ok": true
+    }
+  ],
+  "summary": {
+    "failed": 0,
+    "total": 14
+  },
+  "task": "R06-T043",
+  "tool_versions": {
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "bats": "Bats 1.14.0",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "git_head": "49e766fe01a48d10c55a6623c23b3986b2a5423c",
+    "jq": "jq-1.7.1-apple",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "python": "3.14.6"
+  }
+}
