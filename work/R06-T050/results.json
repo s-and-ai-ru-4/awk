@@ -1,0 +1,159 @@
+{
+  "task": "R06-T050",
+  "timestamp_utc": "2026-11-30T19:44:31+00:00",
+  "exercise": "exercises/practice/scrabble-score",
+  "resolved_paths": {
+    "config": "exercises/practice/scrabble-score/.meta/config.json",
+    "solution": "exercises/practice/scrabble-score/scrabble-score.awk",
+    "test": "exercises/practice/scrabble-score/test-scrabble-score.bats",
+    "example": "exercises/practice/scrabble-score/.meta/example.awk"
+  },
+  "enabled_tests_toml_count": 11,
+  "validation": {
+    "returncode": 0,
+    "executed_cases": 12,
+    "planned_cases": 12,
+    "passed_cases": 12,
+    "failed_cases": 0,
+    "anchored_cases_passed": [
+      "lowercase letter",
+      "uppercase letter",
+      "valuable letter"
+    ]
+  },
+  "decision_table_cases": [
+    {
+      "name": "lowercase letter",
+      "uuid": "f46cda29-1ca5-4ef2-bd45-388a767e3db2",
+      "stdin": "a",
+      "expected_returncode": 0,
+      "expected_stdout": "A,1",
+      "actual_returncode": 0,
+      "actual_stdout": "A,1",
+      "actual_stderr": "",
+      "matched": true
+    },
+    {
+      "name": "uppercase letter",
+      "uuid": "f7794b49-f13e-45d1-a933-4e48459b2201",
+      "stdin": "A",
+      "expected_returncode": 0,
+      "expected_stdout": "A,1",
+      "actual_returncode": 0,
+      "actual_stdout": "A,1",
+      "actual_stderr": "",
+      "matched": true
+    },
+    {
+      "name": "valuable letter",
+      "uuid": "eaba9c76-f9fa-49c9-a1b0-d1ba3a5b31fa",
+      "stdin": "f",
+      "expected_returncode": 0,
+      "expected_stdout": "F,4",
+      "actual_returncode": 0,
+      "actual_stdout": "F,4",
+      "actual_stderr": "",
+      "matched": true
+    },
+    {
+      "name": "empty input",
+      "uuid": "4efe3169-b3b6-4334-8bae-ff4ef24a7e4f",
+      "stdin": "",
+      "expected_returncode": 0,
+      "expected_stdout": ",0",
+      "actual_returncode": 0,
+      "actual_stdout": ",0",
+      "actual_stderr": "",
+      "matched": true
+    },
+    {
+      "name": "bonus: blank tile counts as zero",
+      "uuid": null,
+      "stdin": "abcdefghijklmnop rstuvwxyz",
+      "expected_returncode": 0,
+      "expected_stdout": "ABCDEFGHIJKLMNOP RSTUVWXYZ,77",
+      "actual_returncode": 0,
+      "actual_stdout": "ABCDEFGHIJKLMNOP RSTUVWXYZ,77",
+      "actual_stderr": "",
+      "matched": true
+    }
+  ],
+  "unspecified_probes": [
+    {
+      "label": "digit character (unspecified)",
+      "stdin": "1\n",
+      "observed_returncode": 0,
+      "observed_stdout": "1,0",
+      "observed_stderr": ""
+    },
+    {
+      "label": "punctuation character (unspecified)",
+      "stdin": "!\n",
+      "observed_returncode": 0,
+      "observed_stdout": "!,0",
+      "observed_stderr": ""
+    },
+    {
+      "label": "zero-byte stdin (unspecified)",
+      "stdin": "",
+      "observed_returncode": 0,
+      "observed_stdout": "",
+      "observed_stderr": ""
+    },
+    {
+      "label": "multi-line input (unspecified)",
+      "stdin": "a\nf\n",
+      "observed_returncode": 0,
+      "observed_stdout": "A,1\nF,4",
+      "observed_stderr": ""
+    }
+  ],
+  "hints": {
+    "hints_doc": "exercises/practice/scrabble-score/.docs/hints.md",
+    "verified_tokens": [
+      "lowercase letter",
+      "uppercase letter",
+      "valuable letter",
+      "f46cda29-1ca5-4ef2-bd45-388a767e3db2",
+      "f7794b49-f13e-45d1-a933-4e48459b2201",
+      "eaba9c76-f9fa-49c9-a1b0-d1ba3a5b31fa",
+      "A,1",
+      "F,4",
+      ",0",
+      "ABCDEFGHIJKLMNOP RSTUVWXYZ,77",
+      "Unspecified"
+    ]
+  },
+  "stub": {
+    "stub_path": "exercises/practice/scrabble-score/scrabble-score.awk",
+    "stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "bats_returncode": 1,
+    "still_unsolved": true
+  },
+  "failure_guards": [
+    {
+      "guard": "zero_test_tap",
+      "rejected": true,
+      "reason": "Zero-test run detected (TAP plan 1..0)"
+    },
+    {
+      "guard": "assertion_failure_tap",
+      "rejected": true,
+      "reason": "Test assertions failed: ['lowercase letter']"
+    },
+    {
+      "guard": "non_zero_child_exit",
+      "rejected": true
+    }
+  ],
+  "tool_versions": {
+    "python3": "3.14.5",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.7.1-apple",
+    "git": "git version 2.55.0",
+    "configlet": "4.0.3"
+  },
+  "status": "PASS"
+}

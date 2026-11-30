@@ -1,0 +1,57 @@
+[
+  {
+    "name": "lowercase letter",
+    "uuid": "f46cda29-1ca5-4ef2-bd45-388a767e3db2",
+    "stdin": "a",
+    "expected_returncode": 0,
+    "expected_stdout": "A,1",
+    "actual_returncode": 0,
+    "actual_stdout": "A,1",
+    "actual_stderr": "",
+    "matched": true
+  },
+  {
+    "name": "uppercase letter",
+    "uuid": "f7794b49-f13e-45d1-a933-4e48459b2201",
+    "stdin": "A",
+    "expected_returncode": 0,
+    "expected_stdout": "A,1",
+    "actual_returncode": 0,
+    "actual_stdout": "A,1",
+    "actual_stderr": "",
+    "matched": true
+  },
+  {
+    "name": "valuable letter",
+    "uuid": "eaba9c76-f9fa-49c9-a1b0-d1ba3a5b31fa",
+    "stdin": "f",
+    "expected_returncode": 0,
+    "expected_stdout": "F,4",
+    "actual_returncode": 0,
+    "actual_stdout": "F,4",
+    "actual_stderr": "",
+    "matched": true
+  },
+  {
+    "name": "empty input",
+    "uuid": "4efe3169-b3b6-4334-8bae-ff4ef24a7e4f",
+    "stdin": "",
+    "expected_returncode": 0,
+    "expected_stdout": ",0",
+    "actual_returncode": 0,
+    "actual_stdout": ",0",
+    "actual_stderr": "",
+    "matched": true
+  },
+  {
+    "name": "bonus: blank tile counts as zero",
+    "uuid": null,
+    "stdin": "abcdefghijklmnop rstuvwxyz",
+    "expected_returncode": 0,
+    "expected_stdout": "ABCDEFGHIJKLMNOP RSTUVWXYZ,77",
+    "actual_returncode": 0,
+    "actual_stdout": "ABCDEFGHIJKLMNOP RSTUVWXYZ,77",
+    "actual_stderr": "",
+    "matched": true
+  }
+]

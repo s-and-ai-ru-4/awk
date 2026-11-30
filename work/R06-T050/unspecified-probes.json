@@ -1,0 +1,30 @@
+[
+  {
+    "label": "digit character (unspecified)",
+    "stdin": "1\n",
+    "observed_returncode": 0,
+    "observed_stdout": "1,0",
+    "observed_stderr": ""
+  },
+  {
+    "label": "punctuation character (unspecified)",
+    "stdin": "!\n",
+    "observed_returncode": 0,
+    "observed_stdout": "!,0",
+    "observed_stderr": ""
+  },
+  {
+    "label": "zero-byte stdin (unspecified)",
+    "stdin": "",
+    "observed_returncode": 0,
+    "observed_stdout": "",
+    "observed_stderr": ""
+  },
+  {
+    "label": "multi-line input (unspecified)",
+    "stdin": "a\nf\n",
+    "observed_returncode": 0,
+    "observed_stdout": "A,1\nF,4",
+    "observed_stderr": ""
+  }
+]
