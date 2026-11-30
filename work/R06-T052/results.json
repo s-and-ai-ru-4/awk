@@ -1,0 +1,220 @@
+{
+  "task": "R06-T052",
+  "timestamp_utc": "2026-11-30T19:21:49+00:00",
+  "exercise": "exercises/practice/beer-song",
+  "resolved_paths": {
+    "config": "exercises/practice/beer-song/.meta/config.json",
+    "solution": "exercises/practice/beer-song/beer-song.awk",
+    "test": "exercises/practice/beer-song/test-beer-song.bats",
+    "example": "exercises/practice/beer-song/.meta/example.awk",
+    "bats_extra": "exercises/practice/beer-song/bats-extra.bash"
+  },
+  "executed_cases": 8,
+  "planned_cases": 8,
+  "passed_cases": 8,
+  "failed_cases": 0,
+  "skipped_cases": 0,
+  "anchored_probes": [
+    {
+      "name": "first_generic_verse",
+      "uuid": "5a02fd08-d336-4607-8006-246fe6fa9fb0",
+      "command": [
+        "gawk",
+        "-f",
+        "beer-song.awk",
+        "-v",
+        "verse=99"
+      ],
+      "returncode": 0,
+      "expected": "99 bottles of beer on the wall, 99 bottles of beer.\nTake one down and pass it around, 98 bottles of beer on the wall.",
+      "actual": "99 bottles of beer on the wall, 99 bottles of beer.\nTake one down and pass it around, 98 bottles of beer on the wall.",
+      "matched": true
+    },
+    {
+      "name": "3rd_last_generic_verse",
+      "uuid": "77299ca6-545e-4217-a9cc-606b342e0187",
+      "command": [
+        "gawk",
+        "-f",
+        "beer-song.awk",
+        "-v",
+        "verse=3"
+      ],
+      "returncode": 0,
+      "expected": "3 bottles of beer on the wall, 3 bottles of beer.\nTake one down and pass it around, 2 bottles of beer on the wall.",
+      "actual": "3 bottles of beer on the wall, 3 bottles of beer.\nTake one down and pass it around, 2 bottles of beer on the wall.",
+      "matched": true
+    },
+    {
+      "name": "2nd_last_generic_verse",
+      "uuid": "102cbca0-b197-40fd-b548-e99609b06428",
+      "command": [
+        "gawk",
+        "-f",
+        "beer-song.awk",
+        "-v",
+        "verse=2"
+      ],
+      "returncode": 0,
+      "expected": "2 bottles of beer on the wall, 2 bottles of beer.\nTake one down and pass it around, 1 bottle of beer on the wall.",
+      "actual": "2 bottles of beer on the wall, 2 bottles of beer.\nTake one down and pass it around, 1 bottle of beer on the wall.",
+      "matched": true
+    }
+  ],
+  "mapping": {
+    "enabled_count": 8,
+    "bats_count": 8,
+    "anchored_cases_present": [
+      "first_generic_verse",
+      "3rd_last_generic_verse",
+      "2nd_last_generic_verse"
+    ],
+    "canonical_data_verified": true,
+    "mapping": [
+      {
+        "uuid": "5a02fd08-d336-4607-8006-246fe6fa9fb0",
+        "description": "verse -> single verse -> first generic verse",
+        "bats_case": "first_generic_verse"
+      },
+      {
+        "uuid": "77299ca6-545e-4217-a9cc-606b342e0187",
+        "description": "verse -> single verse -> last generic verse",
+        "bats_case": "3rd_last_generic_verse"
+      },
+      {
+        "uuid": "102cbca0-b197-40fd-b548-e99609b06428",
+        "description": "verse -> single verse -> verse with 2 bottles",
+        "bats_case": "2nd_last_generic_verse"
+      },
+      {
+        "uuid": "b8ef9fce-960e-4d85-a0c9-980a04ec1972",
+        "description": "verse -> single verse -> verse with 1 bottle",
+        "bats_case": "penultimate_verse"
+      },
+      {
+        "uuid": "c59d4076-f671-4ee3-baaa-d4966801f90d",
+        "description": "verse -> single verse -> verse with 0 bottles",
+        "bats_case": "verse_with_zero_bottles"
+      },
+      {
+        "uuid": "7e17c794-402d-4ca6-8f96-4d8f6ee1ec7e",
+        "description": "lyrics -> multiple verses -> first two verses",
+        "bats_case": "first_two_verses"
+      },
+      {
+        "uuid": "949868e7-67e8-43d3-9bb4-69277fe020fb",
+        "description": "lyrics -> multiple verses -> last three verses",
+        "bats_case": "last_three_verses"
+      },
+      {
+        "uuid": "bc220626-126c-4e72-8df4-fddfc0c3e458",
+        "description": "lyrics -> multiple verses -> all verses",
+        "bats_case": "all_verses"
+      }
+    ]
+  },
+  "validation_returncode": 0,
+  "validation_cases": [
+    {
+      "number": 1,
+      "name": "first_generic_verse",
+      "status": "ok",
+      "skipped": false
+    },
+    {
+      "number": 2,
+      "name": "3rd_last_generic_verse",
+      "status": "ok",
+      "skipped": false
+    },
+    {
+      "number": 3,
+      "name": "2nd_last_generic_verse",
+      "status": "ok",
+      "skipped": false
+    },
+    {
+      "number": 4,
+      "name": "penultimate_verse",
+      "status": "ok",
+      "skipped": false
+    },
+    {
+      "number": 5,
+      "name": "verse_with_zero_bottles",
+      "status": "ok",
+      "skipped": false
+    },
+    {
+      "number": 6,
+      "name": "first_two_verses",
+      "status": "ok",
+      "skipped": false
+    },
+    {
+      "number": 7,
+      "name": "last_three_verses",
+      "status": "ok",
+      "skipped": false
+    },
+    {
+      "number": 8,
+      "name": "all_verses",
+      "status": "ok",
+      "skipped": false
+    }
+  ],
+  "stub": {
+    "stub_path": "exercises/practice/beer-song/beer-song.awk",
+    "stub_sha256": "7cff98dfe03b438a0a35a5fdd7e57547d4b73e3f442bea8d4685b6d66c6f6bea",
+    "bats_returncode": 1,
+    "still_unsolved": true
+  },
+  "maintenance_doc": {
+    "path": "docs/maintenance/beer-song.md",
+    "verified_tokens": [
+      "first_generic_verse",
+      "3rd_last_generic_verse",
+      "2nd_last_generic_verse",
+      "5a02fd08-d336-4607-8006-246fe6fa9fb0",
+      "77299ca6-545e-4217-a9cc-606b342e0187",
+      "102cbca0-b197-40fd-b548-e99609b06428",
+      "bin/generate_tests",
+      "bin/validate_one_exercise exercises/practice/beer-song"
+    ]
+  },
+  "failure_guards": [
+    {
+      "guard": "zero_test_tap",
+      "rejected": true,
+      "reason": "Zero-test run detected (TAP plan 1..0)"
+    },
+    {
+      "guard": "assertion_failure_tap",
+      "rejected": true,
+      "reason": "Test assertions failed: ['first_generic_verse']"
+    },
+    {
+      "guard": "non_zero_child_exit",
+      "rejected": true,
+      "child_returncode": 1
+    },
+    {
+      "guard": "non_timestamp_diff",
+      "rejected": true
+    }
+  ],
+  "working_tree": {
+    "exercise_working_tree_clean": true
+  },
+  "tool_versions": {
+    "python3": "3.14.5",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.7.1-apple",
+    "git": "git version 2.55.0",
+    "configlet": "4.0.3"
+  },
+  "status": "PASS"
+}
