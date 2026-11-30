@@ -1,0 +1,34 @@
+{
+  "exercise": "exercises/practice/pascals-triangle",
+  "command": "bin/generate_tests pascals-triangle",
+  "specs": "/private/tmp/claude-501/-Users-yash/aa41819a-d819-45c3-8b00-962e2603aa11/scratchpad/xdg/exercism/configlet/problem-specifications",
+  "specs_commit": "58a752d5d7678acddf1e8b11009319eaec364520",
+  "enabled_cases": [
+    "zero rows",
+    "single row",
+    "two rows",
+    "three rows",
+    "four rows",
+    "five rows",
+    "six rows",
+    "ten rows"
+  ],
+  "generated_cases": [
+    "zero rows",
+    "single row",
+    "two rows",
+    "three rows",
+    "four rows",
+    "five rows",
+    "six rows",
+    "ten rows",
+    "two triangles"
+  ],
+  "checks": {
+    "two_generations_identical_after_normalisation": true,
+    "generation_matches_committed_file": true,
+    "raw_difference_is_timestamp_only": true,
+    "every_enabled_case_generated_in_order": true,
+    "every_enabled_case_found_in_specs": true
+  }
+}

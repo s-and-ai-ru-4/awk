@@ -1,0 +1,32 @@
+[
+  {
+    "actual": "",
+    "case": "zero rows",
+    "expected": "",
+    "input": {
+      "count": 0
+    },
+    "match": true,
+    "uuid": "9920ce55-9629-46d5-85d6-4201f4a4234d"
+  },
+  {
+    "actual": "1",
+    "case": "single row",
+    "expected": "1",
+    "input": {
+      "count": 1
+    },
+    "match": true,
+    "uuid": "70d643ce-a46d-4e93-af58-12d88dd01f21"
+  },
+  {
+    "actual": "1\n1 1",
+    "case": "two rows",
+    "expected": "1\n1 1",
+    "input": {
+      "count": 2
+    },
+    "match": true,
+    "uuid": "a6e5a2a2-fc9a-4b47-9f4f-ed9ad9fbe4bd"
+  }
+]

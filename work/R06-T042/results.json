@@ -1,0 +1,118 @@
+{
+  "checks": [
+    {
+      "actual": [],
+      "check": "reference passes all enabled cases incl. zero/single/two rows",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": "executed=9 plan=9",
+      "check": "executed case count reported and non-zero",
+      "expected": "executed == plan > 0",
+      "ok": true
+    },
+    {
+      "actual": [
+        "child exit status 1",
+        "zero tests executed"
+      ],
+      "check": "zero-test run is rejected",
+      "expected": "zero tests executed",
+      "ok": true
+    },
+    {
+      "actual": [
+        "child exit status 1",
+        "8 assertion failure(s)"
+      ],
+      "check": "wrong reference is rejected (assertion failure + non-zero exit)",
+      "expected": "assertion failure, child exit status",
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "check": "tools/course_checks/r06-t042.py: two generations reproduce the committed tests",
+      "expected": 0,
+      "ok": true
+    },
+    {
+      "actual": [
+        "zero rows",
+        "single row",
+        "two rows",
+        "three rows",
+        "four rows",
+        "five rows",
+        "six rows",
+        "ten rows",
+        "two triangles"
+      ],
+      "check": "named cases come from tests.toml and are generated",
+      "expected": [
+        "zero rows",
+        "single row",
+        "two rows"
+      ],
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "reference output equals canonical expectation for named cases",
+      "expected": "all match",
+      "ok": true
+    },
+    {
+      "actual": "all present",
+      "check": "docs/maintenance/pascals-triangle.md names sources, UUIDs and command",
+      "expected": [
+        "bin/generate_tests pascals-triangle",
+        "canonical-data.json",
+        "tools/course_checks/r06-t042.py",
+        "zero rows",
+        "single row",
+        "two rows",
+        "9920ce55-9629-46d5-85d6-4201f4a4234d",
+        "70d643ce-a46d-4e93-af58-12d88dd01f21",
+        "a6e5a2a2-fc9a-4b47-9f4f-ed9ad9fbe4bd"
+      ],
+      "ok": true
+    },
+    {
+      "actual": {
+        "returncode": 1,
+        "stderr": "Implement this solution",
+        "unsolved": true
+      },
+      "check": "learner stub is still unsolved",
+      "expected": true,
+      "ok": true
+    },
+    {
+      "actual": {
+        "exercises/practice/pascals-triangle/pascals-triangle.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+        "exercises/practice/pascals-triangle/test-pascals-triangle.bats": "33cc33110fb5eec3905d0b711e2c83afe58f6c2708a670d895bb3d2a9fe105cb"
+      },
+      "check": "learner files unchanged (sha256)",
+      "expected": {
+        "exercises/practice/pascals-triangle/pascals-triangle.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+        "exercises/practice/pascals-triangle/test-pascals-triangle.bats": "33cc33110fb5eec3905d0b711e2c83afe58f6c2708a670d895bb3d2a9fe105cb"
+      },
+      "ok": true
+    }
+  ],
+  "summary": {
+    "failed": 0,
+    "total": 10
+  },
+  "task": "R06-T042",
+  "tool_versions": {
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "bats": "Bats 1.14.0",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "git_head": "49e766fe01a48d10c55a6623c23b3986b2a5423c",
+    "jq": "jq-1.7.1-apple",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "python": "3.14.6"
+  }
+}
