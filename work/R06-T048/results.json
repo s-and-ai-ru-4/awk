@@ -1,0 +1,101 @@
+{
+  "task": "R06-T048",
+  "exercise": "exercises/practice/poker",
+  "resolved_paths": {
+    "solution": [
+      "poker.awk"
+    ],
+    "test": [
+      "test-poker.bats"
+    ],
+    "example": [
+      ".meta/example.awk"
+    ]
+  },
+  "validator_exit_code": 0,
+  "executed_bats_cases": 37,
+  "passed_case_names": [
+    "single hand always wins",
+    "highest card out of all hands wins",
+    "a tie has multiple winners",
+    "multiple hands with the same high cards, tie compares next highest ranked, down to last card",
+    "winning high card hand also has the lowest card",
+    "one pair beats high card",
+    "highest pair wins",
+    "both hands have the same pair, high card wins",
+    "two pairs beats one pair",
+    "both hands have two pairs, highest ranked pair wins",
+    "both hands have two pairs, with the same highest ranked pair, tie goes to low pair",
+    "both hands have two identically ranked pairs, tie goes to remaining card (kicker)",
+    "both hands have two pairs that add to the same value, win goes to highest pair",
+    "two pairs first ranked by largest pair",
+    "three of a kind beats two pair",
+    "both hands have three of a kind, tie goes to highest ranked triplet",
+    "with multiple decks, two players can have same three of a kind, ties go to highest remaining cards",
+    "a straight beats three of a kind",
+    "aces can end a straight (10 J Q K A)",
+    "aces can start a straight (A 2 3 4 5)",
+    "aces cannot be in the middle of a straight (Q K A 2 3)",
+    "both hands with a straight, tie goes to highest ranked card",
+    "even though an ace is usually high, a 5-high straight is the lowest-scoring straight",
+    "flush beats a straight",
+    "both hands have a flush, tie goes to high card, down to the last one if necessary",
+    "full house beats a flush",
+    "both hands have a full house, tie goes to highest-ranked triplet",
+    "with multiple decks, both hands have a full house with the same triplet, tie goes to the pair",
+    "four of a kind beats a full house",
+    "both hands have four of a kind, tie goes to high quad",
+    "with multiple decks, both hands with identical four of a kind, tie determined by kicker",
+    "straight flush beats four of a kind",
+    "aces can end a straight flush (10 J Q K A)",
+    "aces can start a straight flush (A 2 3 4 5)",
+    "aces cannot be in the middle of a straight flush (Q K A 2 3)",
+    "both hands have a straight flush, tie goes to highest-ranked card",
+    "even though an ace is usually high, a 5-high straight flush is the lowest-scoring straight flush"
+  ],
+  "named_case_results": [
+    {
+      "name": "single hand always wins",
+      "input": "4S 5S 7H 8D JC",
+      "expected": "4S 5S 7H 8D JC",
+      "actual": "4S 5S 7H 8D JC"
+    },
+    {
+      "name": "highest card out of all hands wins",
+      "input": "4D 5S 6S 8D 3C\n2S 4C 7S 9H 10H\n3S 4S 5D 6H JH",
+      "expected": "3S 4S 5D 6H JH",
+      "actual": "3S 4S 5D 6H JH"
+    },
+    {
+      "name": "a tie has multiple winners",
+      "input": "4D 5S 6S 8D 3C\n2S 4C 7S 9H 10H\n3S 4S 5D 6H JH\n3H 4H 5C 6C JD",
+      "expected": "3S 4S 5D 6H JH\n3H 4H 5C 6C JD",
+      "actual": "3S 4S 5D 6H JH\n3H 4H 5C 6C JD"
+    }
+  ],
+  "invalid_metadata_fixtures": [
+    {
+      "fixture": "missing-reference",
+      "expected_error": "example file does not exist",
+      "actual_error": "example file does not exist: .meta/missing-example.awk"
+    },
+    {
+      "fixture": "missing-test",
+      "expected_error": "test file does not exist",
+      "actual_error": "test file does not exist: missing-test-poker.bats"
+    },
+    {
+      "fixture": "outside-exercise",
+      "expected_error": "path escapes exercise root",
+      "actual_error": "example path escapes exercise root: ../outside-example.awk"
+    }
+  ],
+  "learner_stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+  "tool_versions": {
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.8.2",
+    "python": "Python 3.14.7"
+  }
+}
