@@ -1,0 +1,74 @@
+{
+  "task": "R06-T047",
+  "exercise": "exercises/practice/luhn",
+  "resolved_paths": {
+    "solution": "luhn.awk",
+    "test": "test-luhn.bats",
+    "example": ".meta/example.awk"
+  },
+  "validator_exit_code": 0,
+  "executed_bats_cases": 22,
+  "passed_case_names": [
+    "single digit strings can not be valid",
+    "a single zero is invalid",
+    "a simple valid SIN that remains valid if reversed",
+    "a simple valid SIN that becomes invalid if reversed",
+    "a valid Canadian SIN",
+    "invalid Canadian SIN",
+    "invalid credit card",
+    "invalid long number with an even remainder",
+    "invalid long number with a remainder divisible by 5",
+    "valid number with an even number of digits",
+    "valid number with an odd number of spaces",
+    "valid strings with a non-digit added at the end become invalid",
+    "valid strings with punctuation included become invalid",
+    "valid strings with symbols included become invalid",
+    "single zero with space is invalid",
+    "more than a single zero is valid",
+    "input digit 9 is correctly converted to output digit 9",
+    "very long input is valid",
+    "valid luhn with an odd number of digits and non zero first digit",
+    "using ascii value for non-doubled non-digit isn't allowed",
+    "using ascii value for doubled non-digit isn't allowed",
+    "non-numeric, non-space char in the middle with a sum that's divisible by 10 isn't allowed"
+  ],
+  "case_results": [
+    {
+      "name": "single digit strings can not be valid",
+      "input": "1",
+      "expected": "false",
+      "actual": "false"
+    },
+    {
+      "name": "a single zero is invalid",
+      "input": "0",
+      "expected": "false",
+      "actual": "false"
+    },
+    {
+      "name": "a simple valid SIN that remains valid if reversed",
+      "input": "059",
+      "expected": "true",
+      "actual": "true"
+    }
+  ],
+  "micro_example": {
+    "input_program": "BEGIN {\n    digit = \"8\"\n    doubled = digit * 2\n    print doubled, doubled - (doubled > 9 ? 9 : 0)\n    print \"x\" * 2\n}",
+    "expected_output": [
+      "16 7",
+      "0"
+    ],
+    "actual_output": [
+      "16 7",
+      "0"
+    ]
+  },
+  "learner_stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+  "tool_versions": {
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.8.2",
+    "python": "Python 3.14.7"
+  }
+}
