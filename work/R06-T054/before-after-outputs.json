@@ -1,0 +1,262 @@
+[
+  {
+    "name": "Empty RNA sequence",
+    "stdin": "\n",
+    "expected": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "before": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "after": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  {
+    "name": "RNA complement of cytosine is guanine",
+    "stdin": "C\n",
+    "expected": {
+      "returncode": 0,
+      "stdout": "G",
+      "stderr": ""
+    },
+    "before": {
+      "returncode": 0,
+      "stdout": "G",
+      "stderr": ""
+    },
+    "after": {
+      "returncode": 0,
+      "stdout": "G",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  {
+    "name": "RNA complement of guanine is cytosine",
+    "stdin": "G\n",
+    "expected": {
+      "returncode": 0,
+      "stdout": "C",
+      "stderr": ""
+    },
+    "before": {
+      "returncode": 0,
+      "stdout": "C",
+      "stderr": ""
+    },
+    "after": {
+      "returncode": 0,
+      "stdout": "C",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  {
+    "name": "RNA complement of thymine is adenine",
+    "stdin": "T\n",
+    "expected": {
+      "returncode": 0,
+      "stdout": "A",
+      "stderr": ""
+    },
+    "before": {
+      "returncode": 0,
+      "stdout": "A",
+      "stderr": ""
+    },
+    "after": {
+      "returncode": 0,
+      "stdout": "A",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  {
+    "name": "RNA complement of adenine is uracil",
+    "stdin": "A\n",
+    "expected": {
+      "returncode": 0,
+      "stdout": "U",
+      "stderr": ""
+    },
+    "before": {
+      "returncode": 0,
+      "stdout": "U",
+      "stderr": ""
+    },
+    "after": {
+      "returncode": 0,
+      "stdout": "U",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  {
+    "name": "RNA complement",
+    "stdin": "ACGTGGTCTTAA\n",
+    "expected": {
+      "returncode": 0,
+      "stdout": "UGCACCAGAAUU",
+      "stderr": ""
+    },
+    "before": {
+      "returncode": 0,
+      "stdout": "UGCACCAGAAUU",
+      "stderr": ""
+    },
+    "after": {
+      "returncode": 0,
+      "stdout": "UGCACCAGAAUU",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  {
+    "name": "Handles invalid character",
+    "stdin": "ACGTXCTTA\n",
+    "expected": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "before": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "after": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "identical": true
+  },
+  {
+    "name": "Handles completely invalid string",
+    "stdin": "XXXX\n",
+    "expected": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "before": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "after": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "identical": true
+  },
+  {
+    "name": "Handles partially invalid string",
+    "stdin": "ACGTXCTTAA\n",
+    "expected": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "before": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "after": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "identical": true
+  },
+  {
+    "name": "Zero-byte stdin",
+    "stdin": "",
+    "expected": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "before": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "after": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  {
+    "name": "Multi-line strands",
+    "stdin": "GCTA\nACGT\n",
+    "expected": {
+      "returncode": 0,
+      "stdout": "CGAU\nUGCA",
+      "stderr": ""
+    },
+    "before": {
+      "returncode": 0,
+      "stdout": "CGAU\nUGCA",
+      "stderr": ""
+    },
+    "after": {
+      "returncode": 0,
+      "stdout": "CGAU\nUGCA",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  {
+    "name": "Lowercase invalid nucleotide",
+    "stdin": "c\n",
+    "expected": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "before": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "after": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "identical": true
+  },
+  {
+    "name": "Whitespace invalid character",
+    "stdin": "A C\n",
+    "expected": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "before": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "after": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Invalid nucleotide detected."
+    },
+    "identical": true
+  }
+]

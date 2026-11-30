@@ -1,21 +1,25 @@
 BEGIN {
     FS = ""
-    translation["G"] = "C"
-    translation["C"] = "G"
-    translation["A"] = "U"
-    translation["T"] = "A"
-
+    complement["G"] = "C"
+    complement["C"] = "G"
+    complement["A"] = "U"
+    complement["T"] = "A"
 }
 
 {
-    out = ""
+    print transcribe_strand()
+}
+
+function transcribe_strand(    i, nucleotide, rna_strand) {
+    rna_strand = ""
+    # Invariant: rna_strand holds the RNA complement of the first i - 1 validated DNA nucleotides.
     for (i = 1; i <= NF; i++) {
-        if ($i in translation) {
-            out = out translation[$i]
-        } else {
+        nucleotide = $i
+        if (!(nucleotide in complement)) {
             print "Invalid nucleotide detected." > "/dev/stderr"
             exit 1
         }
+        rna_strand = rna_strand complement[nucleotide]
     }
-    print out 
+    return rna_strand
 }

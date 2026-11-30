@@ -1,0 +1,68 @@
+{
+  "task": "R06-T054",
+  "timestamp_utc": "2026-11-30T19:34:30+00:00",
+  "exercise": "exercises/practice/rna-transcription",
+  "resolved_paths": {
+    "config": "exercises/practice/rna-transcription/.meta/config.json",
+    "solution": "exercises/practice/rna-transcription/rna-transcription.awk",
+    "test": "exercises/practice/rna-transcription/test-rna-transcription.bats",
+    "example": "exercises/practice/rna-transcription/.meta/example.awk"
+  },
+  "enabled_tests_toml_count": 6,
+  "before_validation": {
+    "returncode": 0,
+    "executed_cases": 9,
+    "planned_cases": 9,
+    "passed_cases": 9
+  },
+  "after_validation": {
+    "returncode": 0,
+    "executed_cases": 9,
+    "planned_cases": 9,
+    "passed_cases": 9,
+    "anchored_cases_passed": [
+      "Empty RNA sequence",
+      "RNA complement of cytosine is guanine",
+      "RNA complement of guanine is cytosine"
+    ]
+  },
+  "before_after_probe_count": 13,
+  "all_before_after_identical": true,
+  "refactor": {
+    "diff": "--- example.before.awk\n+++ .meta/example.awk\n@@ -1,21 +1,25 @@\n BEGIN {\n     FS = \"\"\n-    translation[\"G\"] = \"C\"\n-    translation[\"C\"] = \"G\"\n-    translation[\"A\"] = \"U\"\n-    translation[\"T\"] = \"A\"\n-\n+    complement[\"G\"] = \"C\"\n+    complement[\"C\"] = \"G\"\n+    complement[\"A\"] = \"U\"\n+    complement[\"T\"] = \"A\"\n }\n \n {\n-    out = \"\"\n+    print transcribe_strand()\n+}\n+\n+function transcribe_strand(    i, nucleotide, rna_strand) {\n+    rna_strand = \"\"\n+    # Invariant: rna_strand holds the RNA complement of the first i - 1 validated DNA nucleotides.\n     for (i = 1; i <= NF; i++) {\n-        if ($i in translation) {\n-            out = out translation[$i]\n-        } else {\n+        nucleotide = $i\n+        if (!(nucleotide in complement)) {\n             print \"Invalid nucleotide detected.\" > \"/dev/stderr\"\n             exit 1\n         }\n+        rna_strand = rna_strand complement[nucleotide]\n     }\n-    print out \n+    return rna_strand\n }\n",
+    "helper_extracted": "transcribe_strand",
+    "invariant_comment_present": true
+  },
+  "stub": {
+    "stub_path": "exercises/practice/rna-transcription/rna-transcription.awk",
+    "stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "bats_returncode": 1,
+    "still_unsolved": true
+  },
+  "failure_guards": [
+    {
+      "guard": "zero_test_tap",
+      "rejected": true,
+      "reason": "Zero-test run detected (TAP plan 1..0)"
+    },
+    {
+      "guard": "assertion_failure_tap",
+      "rejected": true,
+      "reason": "Test assertions failed: ['Empty RNA sequence']"
+    },
+    {
+      "guard": "non_zero_child_exit",
+      "rejected": true
+    }
+  ],
+  "tool_versions": {
+    "python3": "3.14.5",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.7.1-apple",
+    "git": "git version 2.55.0",
+    "configlet": "4.0.3"
+  },
+  "status": "PASS"
+}
