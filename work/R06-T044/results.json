@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "actual": "4185222772f7bce78b357eec0d36a4006b4976242386c4ec2c9f4bb15a3db646",
+      "check": "example.before.awk is the reference from origin/main",
+      "expected": "4185222772f7bce78b357eec0d36a4006b4976242386c4ec2c9f4bb15a3db646",
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "before: all enabled cases pass incl. 0/1/4 eggs",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "after: all enabled cases pass incl. 0/1/4 eggs",
+      "expected": [],
+      "ok": true
+    },
+    {
+      "actual": 4,
+      "check": "same executed case count before and after",
+      "expected": 4,
+      "ok": true
+    },
+    {
+      "actual": [
+        "child exit status 1",
+        "zero tests executed"
+      ],
+      "check": "zero-test run is rejected",
+      "expected": "zero tests executed",
+      "ok": true
+    },
+    {
+      "actual": "identical",
+      "check": "before/after stdout, stderr and exit status identical on all probes",
+      "expected": "identical",
+      "ok": true
+    },
+    {
+      "actual": [],
+      "check": "no new dependency (@load/@include/system/getline)",
+      "expected": "none",
+      "ok": true
+    },
+    {
+      "actual": true,
+      "check": "refactor is documented with the loop invariant",
+      "expected": "comment present",
+      "ok": true
+    },
+    {
+      "actual": [
+        "exercises/practice/eliuds-eggs/.meta/example.awk"
+      ],
+      "check": "only the reference changed under exercises/",
+      "expected": [
+        "exercises/practice/eliuds-eggs/.meta/example.awk"
+      ],
+      "ok": true
+    },
+    {
+      "actual": {
+        "returncode": 1,
+        "stderr": "Implement this solution",
+        "unsolved": true
+      },
+      "check": "learner stub is still unsolved",
+      "expected": true,
+      "ok": true
+    },
+    {
+      "actual": {
+        "exercises/practice/eliuds-eggs/pop-count.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+        "exercises/practice/eliuds-eggs/test-pop-count.bats": "9172c9dc40fae2e1b062d0cbb98bf5a9942099e4d24628c1b701c196bf803014"
+      },
+      "check": "learner files unchanged (sha256)",
+      "expected": {
+        "exercises/practice/eliuds-eggs/pop-count.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+        "exercises/practice/eliuds-eggs/test-pop-count.bats": "9172c9dc40fae2e1b062d0cbb98bf5a9942099e4d24628c1b701c196bf803014"
+      },
+      "ok": true
+    }
+  ],
+  "summary": {
+    "failed": 0,
+    "total": 11
+  },
+  "task": "R06-T044",
+  "tool_versions": {
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "bats": "Bats 1.14.0",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "git_head": "49e766fe01a48d10c55a6623c23b3986b2a5423c",
+    "jq": "jq-1.7.1-apple",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "python": "3.14.6"
+  }
+}

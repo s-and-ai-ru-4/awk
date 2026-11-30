@@ -1,0 +1,184 @@
+[
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "0\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "0\n"
+    },
+    "same": true,
+    "stdin": "0"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "1\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "1\n"
+    },
+    "same": true,
+    "stdin": "16"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "4\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "4\n"
+    },
+    "same": true,
+    "stdin": "89"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "13\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "13\n"
+    },
+    "same": true,
+    "stdin": "2000000000"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "1\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "1\n"
+    },
+    "same": true,
+    "stdin": "1"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "8\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "8\n"
+    },
+    "same": true,
+    "stdin": "255"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "1\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "1\n"
+    },
+    "same": true,
+    "stdin": "256"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "32\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "32\n"
+    },
+    "same": true,
+    "stdin": "4294967295"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "53\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "53\n"
+    },
+    "same": true,
+    "stdin": "9007199254740991"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "0\n1\n4\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "0\n1\n4\n"
+    },
+    "same": true,
+    "stdin": "0\n16\n89"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    "same": true,
+    "stdin": ""
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "0\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "0\n"
+    },
+    "same": true,
+    "stdin": "-5"
+  },
+  {
+    "after": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "2\n"
+    },
+    "before": {
+      "rc": 0,
+      "stderr": "",
+      "stdout": "2\n"
+    },
+    "same": true,
+    "stdin": "12abc"
+  }
+]

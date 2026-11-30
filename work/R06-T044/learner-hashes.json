@@ -1,0 +1,10 @@
+{
+  "after": {
+    "exercises/practice/eliuds-eggs/pop-count.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "exercises/practice/eliuds-eggs/test-pop-count.bats": "9172c9dc40fae2e1b062d0cbb98bf5a9942099e4d24628c1b701c196bf803014"
+  },
+  "before": {
+    "exercises/practice/eliuds-eggs/pop-count.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "exercises/practice/eliuds-eggs/test-pop-count.bats": "9172c9dc40fae2e1b062d0cbb98bf5a9942099e4d24628c1b701c196bf803014"
+  }
+}
