@@ -1,0 +1,10 @@
+{
+  "after": {
+    "exercises/practice/series/series.awk": "4f1adfbd1f571625e23dc26951dcaca9c3bfa1f5ef0cf161b6f6593814d9ab5f",
+    "exercises/practice/series/test-series.bats": "6aeab597903fc121270f5b9987b20d15850f0121aa350d1941873d0c57fb4a69"
+  },
+  "before": {
+    "exercises/practice/series/series.awk": "4f1adfbd1f571625e23dc26951dcaca9c3bfa1f5ef0cf161b6f6593814d9ab5f",
+    "exercises/practice/series/test-series.bats": "6aeab597903fc121270f5b9987b20d15850f0121aa350d1941873d0c57fb4a69"
+  }
+}

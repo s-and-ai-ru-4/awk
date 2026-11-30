@@ -1,0 +1,93 @@
+{
+  "reference": {
+    "command": "bin/validate_one_exercise exercises/practice/series",
+    "executed": 11,
+    "failed": 0,
+    "filter": null,
+    "passed": 11,
+    "plan": 11,
+    "reference": "exercises/practice/series/.meta/example.awk",
+    "returncode": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "slices of one from one",
+        "number": 1,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slices of one from two",
+        "number": 2,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slices of two",
+        "number": 3,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slices of two overlap",
+        "number": 4,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slices can include duplicates",
+        "number": 5,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slices of a long series",
+        "number": 6,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slice length is too large",
+        "number": 7,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slice length is way too large",
+        "number": 8,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slice length cannot be zero",
+        "number": 9,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "slice length cannot be negative",
+        "number": 10,
+        "skipped": false,
+        "status": "ok"
+      },
+      {
+        "name": "empty series is invalid",
+        "number": 11,
+        "skipped": false,
+        "status": "ok"
+      }
+    ]
+  },
+  "zero_tests": {
+    "command": "bin/validate_one_exercise exercises/practice/series",
+    "executed": 0,
+    "failed": 0,
+    "filter": "^no such test$",
+    "passed": 0,
+    "plan": 0,
+    "reference": "exercises/practice/series/.meta/example.awk",
+    "returncode": 1,
+    "skipped": 0,
+    "tests": []
+  }
+}

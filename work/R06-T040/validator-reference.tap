@@ -1,0 +1,13 @@
+Processing series
+1..11
+ok 1 slices of one from one
+ok 2 slices of one from two
+ok 3 slices of two
+ok 4 slices of two overlap
+ok 5 slices can include duplicates
+ok 6 slices of a long series
+ok 7 slice length is too large
+ok 8 slice length is way too large
+ok 9 slice length cannot be zero
+ok 10 slice length cannot be negative
+ok 11 empty series is invalid

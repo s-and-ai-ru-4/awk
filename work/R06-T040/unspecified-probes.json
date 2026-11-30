@@ -1,0 +1,17 @@
+{
+  "empty series and len=0": {
+    "rc": 1,
+    "stderr": "series cannot be empty",
+    "stdout": ""
+  },
+  "len empty (-v len=)": {
+    "rc": 1,
+    "stderr": "slice length cannot be negative",
+    "stdout": ""
+  },
+  "non-digit series": {
+    "rc": 0,
+    "stderr": "",
+    "stdout": "a1 1b"
+  }
+}
