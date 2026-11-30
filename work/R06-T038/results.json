@@ -1,0 +1,230 @@
+{
+  "task": "R06-T038",
+  "student": {
+    "name": "Yash Jit",
+    "roll_no": "2601010399"
+  },
+  "exercise": "exercises/practice/rotational-cipher",
+  "metadata_validation": {
+    "config_path": "exercises/practice/rotational-cipher/.meta/config.json",
+    "valid": true,
+    "reason": "ok: all declared files resolve inside the exercise directory and exist",
+    "declared_roles": {
+      "solution": [
+        "rotational-cipher.awk"
+      ],
+      "test": [
+        "test-rotational-cipher.bats"
+      ],
+      "example": [
+        ".meta/example.awk"
+      ],
+      "editor": []
+    },
+    "resolved_files": {
+      "solution": [
+        {
+          "declared": "rotational-cipher.awk",
+          "resolved_relative_to_exercise": "rotational-cipher.awk",
+          "exists": true,
+          "inside_exercise_dir": true
+        }
+      ],
+      "test": [
+        {
+          "declared": "test-rotational-cipher.bats",
+          "resolved_relative_to_exercise": "test-rotational-cipher.bats",
+          "exists": true,
+          "inside_exercise_dir": true
+        }
+      ],
+      "example": [
+        {
+          "declared": ".meta/example.awk",
+          "resolved_relative_to_exercise": ".meta/example.awk",
+          "exists": true,
+          "inside_exercise_dir": true
+        }
+      ],
+      "editor": []
+    }
+  },
+  "invalid_metadata_fixtures": [
+    {
+      "fixture": "missing_reference",
+      "description": "config.json points files.example[0] to non-existent '.meta/missing-example.awk'",
+      "mutated_files_config": {
+        "solution": [
+          "rotational-cipher.awk"
+        ],
+        "test": [
+          "test-rotational-cipher.bats"
+        ],
+        "example": [
+          ".meta/missing-example.awk"
+        ]
+      },
+      "checker_valid": false,
+      "expected_reason_prefix": "missing_reference (example):",
+      "actual_reason": "missing_reference (example): declared file '.meta/missing-example.awk' does not exist at '/private/var/folders/cg/2qwfh13s50s4vf4bw5jq6_bh0000gn/T/R06-T038-fixture-missing_reference-wp54ta_r/rotational-cipher/.meta/missing-example.awk'",
+      "failed_for_intended_reason": true
+    },
+    {
+      "fixture": "missing_test",
+      "description": "config.json points files.test[0] to non-existent 'missing-test-rotational-cipher.bats'",
+      "mutated_files_config": {
+        "solution": [
+          "rotational-cipher.awk"
+        ],
+        "test": [
+          "missing-test-rotational-cipher.bats"
+        ],
+        "example": [
+          ".meta/example.awk"
+        ]
+      },
+      "checker_valid": false,
+      "expected_reason_prefix": "missing_test (test):",
+      "actual_reason": "missing_test (test): declared file 'missing-test-rotational-cipher.bats' does not exist at '/private/var/folders/cg/2qwfh13s50s4vf4bw5jq6_bh0000gn/T/R06-T038-fixture-missing_test-0lvzop7i/rotational-cipher/missing-test-rotational-cipher.bats'",
+      "failed_for_intended_reason": true
+    },
+    {
+      "fixture": "outside_exercise_path",
+      "description": "config.json points files.example[0] to '../../../bin/validate_one_exercise' (parent traversal)",
+      "mutated_files_config": {
+        "solution": [
+          "rotational-cipher.awk"
+        ],
+        "test": [
+          "test-rotational-cipher.bats"
+        ],
+        "example": [
+          "../../../bin/validate_one_exercise"
+        ]
+      },
+      "checker_valid": false,
+      "expected_reason_prefix": "outside_exercise_path (example):",
+      "actual_reason": "outside_exercise_path (example): declared path '../../../bin/validate_one_exercise' uses parent traversal or absolute path escaping the exercise directory",
+      "failed_for_intended_reason": true
+    }
+  ],
+  "tool_versions": {
+    "python3": "Python 3.14.7",
+    "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+    "awk": "awk version 20200816",
+    "bats": "Bats 1.14.0",
+    "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+    "jq": "jq-1.8.2",
+    "git": "git version 2.55.0",
+    "os": "Darwin 27.0.0 (arm64) - macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "validation": {
+    "validator_command": "bin/validate_one_exercise exercises/practice/rotational-cipher",
+    "validator_returncode": 0,
+    "expected_enabled_cases": 10,
+    "executed_cases": 10,
+    "passed_cases_count": 10,
+    "failed_cases_count": 0,
+    "named_cases_verified": {
+      "rotate a by 0, same output as input": true,
+      "rotate a by 1": true,
+      "rotate a by 26, same output as input": true
+    },
+    "learner_stub_unsolved": true,
+    "learner_stub_unchanged": true,
+    "stub_sha256": "ee7cb044f34a3e12b954fe0bbc8ec76cfba058754ef137e3ab0ce04b2329a58d",
+    "example_sha256": "d9126d16b2f8a2946141a5a6fb7a13871b4c1c077a0bb5e34e509a08423e66a3",
+    "cases": [
+      {
+        "name": "rotate a by 0, same output as input",
+        "distance": 0,
+        "input": "a",
+        "expected_output": "a",
+        "actual_output": "a",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate a by 1",
+        "distance": 1,
+        "input": "a",
+        "expected_output": "b",
+        "actual_output": "b",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate a by 26, same output as input",
+        "distance": 26,
+        "input": "a",
+        "expected_output": "a",
+        "actual_output": "a",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate m by 13",
+        "distance": 13,
+        "input": "m",
+        "expected_output": "z",
+        "actual_output": "z",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate n by 13 with wrap around alphabet",
+        "distance": 13,
+        "input": "n",
+        "expected_output": "a",
+        "actual_output": "a",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate capital letters",
+        "distance": 5,
+        "input": "OMG",
+        "expected_output": "TRL",
+        "actual_output": "TRL",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate spaces",
+        "distance": 5,
+        "input": "O M G",
+        "expected_output": "T R L",
+        "actual_output": "T R L",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate numbers",
+        "distance": 4,
+        "input": "Testing 1 2 3 testing",
+        "expected_output": "Xiwxmrk 1 2 3 xiwxmrk",
+        "actual_output": "Xiwxmrk 1 2 3 xiwxmrk",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate punctuation",
+        "distance": 21,
+        "input": "Let's eat, Grandma!",
+        "expected_output": "Gzo'n zvo, Bmviyhv!",
+        "actual_output": "Gzo'n zvo, Bmviyhv!",
+        "returncode": 0,
+        "passed": true
+      },
+      {
+        "name": "rotate all letters",
+        "distance": 13,
+        "input": "The quick brown fox jumps over the lazy dog.",
+        "expected_output": "Gur dhvpx oebja sbk whzcf bire gur ynml qbt.",
+        "actual_output": "Gur dhvpx oebja sbk whzcf bire gur ynml qbt.",
+        "returncode": 0,
+        "passed": true
+      }
+    ]
+  }
+}
