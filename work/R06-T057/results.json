@@ -1,0 +1,67 @@
+{
+  "task": "R06-T057",
+  "exercise": "exercises/practice/armstrong-numbers",
+  "cases_passed": 11,
+  "cases_planned": 11,
+  "named_cases": [
+    {
+      "case": "Zero is an Armstrong number",
+      "input": "0",
+      "expected": "true",
+      "actual": "true"
+    },
+    {
+      "case": "Single-digit numbers are Armstrong numbers",
+      "input": "5",
+      "expected": "true",
+      "actual": "true"
+    },
+    {
+      "case": "There are no two-digit Armstrong numbers",
+      "input": "10",
+      "expected": "false",
+      "actual": "false"
+    }
+  ],
+  "micro_examples": {
+    "coercion": {
+      "cmd": [
+        "gawk",
+        "-v",
+        "num=35",
+        "-f",
+        "/Users/aalokyadav/.gemini/antigravity/scratch/deepanshu-awk/work/R06-T057/micro-coercion.awk"
+      ],
+      "returncode": 0,
+      "stdout": "2 3 25 numeric-eq",
+      "stderr": ""
+    },
+    "pitfall_without_M": {
+      "cmd": [
+        "gawk",
+        "-f",
+        "/Users/aalokyadav/.gemini/antigravity/scratch/deepanshu-awk/work/R06-T057/micro-pitfall.awk"
+      ],
+      "returncode": 0,
+      "stdout": "equal",
+      "stderr": ""
+    },
+    "pitfall_with_M": {
+      "cmd": [
+        "gawk",
+        "-M",
+        "-f",
+        "/Users/aalokyadav/.gemini/antigravity/scratch/deepanshu-awk/work/R06-T057/micro-pitfall.awk"
+      ],
+      "returncode": 0,
+      "stdout": "different",
+      "stderr": ""
+    }
+  },
+  "negative_guards": {
+    "failing_impl_exit_nonzero": true,
+    "zero_test_detected": true
+  },
+  "learner_stub_unsolved": true,
+  "learner_stub_sha256": "0dd4b02906ec579e096e207120a5460c9fad7ba6ba319203fa47a72e180e2f75"
+}
