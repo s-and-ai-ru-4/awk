@@ -1,0 +1,13 @@
+Processing grains
+1..11
+ok 1 grains on square 1
+ok 2 grains on square 2
+ok 3 grains on square 3
+ok 4 grains on square 4
+ok 5 grains on square 16
+ok 6 grains on square 32
+ok 7 grains on square 64
+ok 8 square 0 is invalid
+ok 9 negative square is invalid
+ok 10 square greater than 64 is invalid
+ok 11 returns the total number of grains on the board

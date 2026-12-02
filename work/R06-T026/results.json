@@ -1,0 +1,16 @@
+{
+  "task": "R06-T026",
+  "exercise": "exercises/practice/grains",
+  "resolved_paths": {
+    "example": ".meta/example.awk",
+    "solution": "grains.awk",
+    "test": "test-grains.bats"
+  },
+  "stub_unsolved": true,
+  "reference_returncode": 0,
+  "reference_test_count": 11,
+  "alternative_returncode": 0,
+  "alternative_test_count": 11,
+  "cases_compared": 11,
+  "status": "PASS"
+}
