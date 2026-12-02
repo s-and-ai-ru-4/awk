@@ -1,0 +1,16 @@
+{
+  "task": "R06-T024",
+  "exercise": "exercises/practice/line-up",
+  "resolved_paths": {
+    "example": ".meta/example.awk",
+    "solution": "line-up.awk",
+    "test": "test-line-up.bats"
+  },
+  "stub_unsolved": true,
+  "before_returncode": 0,
+  "before_test_count": 25,
+  "after_returncode": 0,
+  "after_test_count": 25,
+  "cases_verified": 25,
+  "status": "PASS"
+}

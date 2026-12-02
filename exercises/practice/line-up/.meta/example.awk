@@ -2,9 +2,18 @@
     print $1 ", you are the " $2 suffix($2) " customer we serve today. Thank you!"
 }
 
-function suffix(number) {
-    if (number ~ /(1[123]|[^123])$/) return "th"
-    else if (number ~ /1$/) return "st"
-    else if (number ~ /2$/) return "nd"
-    else return "rd"
+function suffix(number, last_two, last_digit) {
+    # The 11th, 12th, and 13th are exceptions to the final-digit rule.
+    last_two = substr(number, length(number) - 1)
+    if (last_two >= 11 && last_two <= 13)
+        return "th"
+
+    last_digit = substr(number, length(number))
+    if (last_digit == 1)
+        return "st"
+    if (last_digit == 2)
+        return "nd"
+    if (last_digit == 3)
+        return "rd"
+    return "th"
 }

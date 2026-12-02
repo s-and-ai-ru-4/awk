@@ -1,0 +1,227 @@
+[
+  {
+    "id": "7760d1b8-4864-4db4-953b-0fa7c047dbc0",
+    "name": "format smallest non-exceptional ordinal numeral 4",
+    "input": "Gianna 4",
+    "expected": "Gianna, you are the 4th customer we serve today. Thank you!",
+    "before_actual": "Gianna, you are the 4th customer we serve today. Thank you!",
+    "after_actual": "Gianna, you are the 4th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "e8b7c715-6baa-4f7b-8fb3-2fa48044ab7a",
+    "name": "format greatest single digit non-exceptional ordinal numeral 9",
+    "input": "Maarten 9",
+    "expected": "Maarten, you are the 9th customer we serve today. Thank you!",
+    "before_actual": "Maarten, you are the 9th customer we serve today. Thank you!",
+    "after_actual": "Maarten, you are the 9th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "f370aae9-7ae7-4247-90ce-e8ff8c6934df",
+    "name": "format non-exceptional ordinal numeral 5",
+    "input": "Petronila 5",
+    "expected": "Petronila, you are the 5th customer we serve today. Thank you!",
+    "before_actual": "Petronila, you are the 5th customer we serve today. Thank you!",
+    "after_actual": "Petronila, you are the 5th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "37f10dea-42a2-49de-bb92-0b690b677908",
+    "name": "format non-exceptional ordinal numeral 6",
+    "input": "Attakullakulla 6",
+    "expected": "Attakullakulla, you are the 6th customer we serve today. Thank you!",
+    "before_actual": "Attakullakulla, you are the 6th customer we serve today. Thank you!",
+    "after_actual": "Attakullakulla, you are the 6th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "d8dfb9a2-3a1f-4fee-9dae-01af3600054e",
+    "name": "format non-exceptional ordinal numeral 7",
+    "input": "Kate 7",
+    "expected": "Kate, you are the 7th customer we serve today. Thank you!",
+    "before_actual": "Kate, you are the 7th customer we serve today. Thank you!",
+    "after_actual": "Kate, you are the 7th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "505ec372-1803-42b1-9377-6934890fd055",
+    "name": "format non-exceptional ordinal numeral 8",
+    "input": "Maximiliano 8",
+    "expected": "Maximiliano, you are the 8th customer we serve today. Thank you!",
+    "before_actual": "Maximiliano, you are the 8th customer we serve today. Thank you!",
+    "after_actual": "Maximiliano, you are the 8th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "8267072d-be1f-4f70-b34a-76b7557a47b9",
+    "name": "format exceptional ordinal numeral 1",
+    "input": "Mary 1",
+    "expected": "Mary, you are the 1st customer we serve today. Thank you!",
+    "before_actual": "Mary, you are the 1st customer we serve today. Thank you!",
+    "after_actual": "Mary, you are the 1st customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "4d8753cb-0364-4b29-84b8-4374a4fa2e3f",
+    "name": "format exceptional ordinal numeral 2",
+    "input": "Haruto 2",
+    "expected": "Haruto, you are the 2nd customer we serve today. Thank you!",
+    "before_actual": "Haruto, you are the 2nd customer we serve today. Thank you!",
+    "after_actual": "Haruto, you are the 2nd customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "8d44c223-3a7e-4f48-a0ca-78e67bf98aa7",
+    "name": "format exceptional ordinal numeral 3",
+    "input": "Henriette 3",
+    "expected": "Henriette, you are the 3rd customer we serve today. Thank you!",
+    "before_actual": "Henriette, you are the 3rd customer we serve today. Thank you!",
+    "after_actual": "Henriette, you are the 3rd customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "6c4f6c88-b306-4f40-bc78-97cdd583c21a",
+    "name": "format smallest two digit non-exceptional ordinal numeral 10",
+    "input": "Alvarez 10",
+    "expected": "Alvarez, you are the 10th customer we serve today. Thank you!",
+    "before_actual": "Alvarez, you are the 10th customer we serve today. Thank you!",
+    "after_actual": "Alvarez, you are the 10th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "e257a43f-d2b1-457a-97df-25f0923fc62a",
+    "name": "format non-exceptional ordinal numeral 11",
+    "input": "Jacqueline 11",
+    "expected": "Jacqueline, you are the 11th customer we serve today. Thank you!",
+    "before_actual": "Jacqueline, you are the 11th customer we serve today. Thank you!",
+    "after_actual": "Jacqueline, you are the 11th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "bb1db695-4d64-457f-81b8-4f5a2107e3f4",
+    "name": "format non-exceptional ordinal numeral 12",
+    "input": "Juan 12",
+    "expected": "Juan, you are the 12th customer we serve today. Thank you!",
+    "before_actual": "Juan, you are the 12th customer we serve today. Thank you!",
+    "after_actual": "Juan, you are the 12th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "60a3187c-9403-4835-97de-4f10ebfd63e2",
+    "name": "format non-exceptional ordinal numeral 13",
+    "input": "Patricia 13",
+    "expected": "Patricia, you are the 13th customer we serve today. Thank you!",
+    "before_actual": "Patricia, you are the 13th customer we serve today. Thank you!",
+    "after_actual": "Patricia, you are the 13th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "2bdcebc5-c029-4874-b6cc-e9bec80d603a",
+    "name": "format exceptional ordinal numeral 21",
+    "input": "Washi 21",
+    "expected": "Washi, you are the 21st customer we serve today. Thank you!",
+    "before_actual": "Washi, you are the 21st customer we serve today. Thank you!",
+    "after_actual": "Washi, you are the 21st customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "a98e2e22-ab41-4557-a7c2-efedc19c16da",
+    "name": "format exceptional ordinal numeral 22 ending in nd even though it is a multiple of 11",
+    "input": "Ingrid 22",
+    "expected": "Ingrid, you are the 22nd customer we serve today. Thank you!",
+    "before_actual": "Ingrid, you are the 22nd customer we serve today. Thank you!",
+    "after_actual": "Ingrid, you are the 22nd customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "ab45d2fb-e0ee-4016-b605-76917584db0a",
+    "name": "format exceptional ordinal numeral 33 ending in rd even though it is a multiple of 11",
+    "input": "Mario 33",
+    "expected": "Mario, you are the 33rd customer we serve today. Thank you!",
+    "before_actual": "Mario, you are the 33rd customer we serve today. Thank you!",
+    "after_actual": "Mario, you are the 33rd customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "c9243603-9f17-45b3-9a41-db9ebdbf08e1",
+    "name": "format exceptional ordinal numeral 52 ending in nd even though it is a multiple of 13",
+    "input": "Quentin 52",
+    "expected": "Quentin, you are the 52nd customer we serve today. Thank you!",
+    "before_actual": "Quentin, you are the 52nd customer we serve today. Thank you!",
+    "after_actual": "Quentin, you are the 52nd customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "74ee2317-0295-49d2-baf0-d56bcefa14e3",
+    "name": "format exceptional ordinal numeral 62",
+    "input": "Nayra 62",
+    "expected": "Nayra, you are the 62nd customer we serve today. Thank you!",
+    "before_actual": "Nayra, you are the 62nd customer we serve today. Thank you!",
+    "after_actual": "Nayra, you are the 62nd customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "3f6c408c-4331-42b6-bb6c-3ad0823e568a",
+    "name": "format non-exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12",
+    "input": "Ugo 72",
+    "expected": "Ugo, you are the 72nd customer we serve today. Thank you!",
+    "before_actual": "Ugo, you are the 72nd customer we serve today. Thank you!",
+    "after_actual": "Ugo, you are the 72nd customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "8db52cd9-9689-413f-a812-6c36fcfd0d07",
+    "name": "format exceptional ordinal numeral 91 ending in st even though it is a multiple of 13",
+    "input": "Boris 91",
+    "expected": "Boris, you are the 91st customer we serve today. Thank you!",
+    "before_actual": "Boris, you are the 91st customer we serve today. Thank you!",
+    "after_actual": "Boris, you are the 91st customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "b37c332d-7f68-40e3-8503-e43cbd67a0c4",
+    "name": "format exceptional ordinal numeral 100",
+    "input": "John 100",
+    "expected": "John, you are the 100th customer we serve today. Thank you!",
+    "before_actual": "John, you are the 100th customer we serve today. Thank you!",
+    "after_actual": "John, you are the 100th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "0375f250-ce92-4195-9555-00e28ccc4d99",
+    "name": "format exceptional ordinal numeral 101",
+    "input": "Zeinab 101",
+    "expected": "Zeinab, you are the 101st customer we serve today. Thank you!",
+    "before_actual": "Zeinab, you are the 101st customer we serve today. Thank you!",
+    "after_actual": "Zeinab, you are the 101st customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "0d8a4974-9a8a-45a4-aca7-a9fb473c9836",
+    "name": "format non-exceptional ordinal numeral 112",
+    "input": "Knud 112",
+    "expected": "Knud, you are the 112th customer we serve today. Thank you!",
+    "before_actual": "Knud, you are the 112th customer we serve today. Thank you!",
+    "after_actual": "Knud, you are the 112th customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "06b62efe-199e-4ce7-970d-4bf73945713f",
+    "name": "format exceptional ordinal numeral 123",
+    "input": "Yma 123",
+    "expected": "Yma, you are the 123rd customer we serve today. Thank you!",
+    "before_actual": "Yma, you are the 123rd customer we serve today. Thank you!",
+    "after_actual": "Yma, you are the 123rd customer we serve today. Thank you!",
+    "returncode": 0
+  },
+  {
+    "id": "6792c54e-59a7-4faf-839a-c4bb61014229",
+    "name": "format large number 972 ending in nd even though it is a multiple of 12",
+    "input": "Elias 972",
+    "expected": "Elias, you are the 972nd customer we serve today. Thank you!",
+    "before_actual": "Elias, you are the 972nd customer we serve today. Thank you!",
+    "after_actual": "Elias, you are the 972nd customer we serve today. Thank you!",
+    "returncode": 0
+  }
+]
