@@ -1,0 +1,34 @@
+[
+  {
+    "case": "empty plaintext results in an empty ciphertext",
+    "input": "",
+    "expected": "",
+    "reference_actual": "",
+    "alternative_actual": "",
+    "match": true
+  },
+  {
+    "case": "normalization results in empty plaintext",
+    "input": "... --- ...",
+    "expected": "",
+    "reference_actual": "",
+    "alternative_actual": "",
+    "match": true
+  },
+  {
+    "case": "Lowercase",
+    "input": "A",
+    "expected": "a",
+    "reference_actual": "a",
+    "alternative_actual": "a",
+    "match": true
+  },
+  {
+    "case": "8 character plaintext results in 3 chunks, the last one with a trailing space",
+    "input": "Chill out.",
+    "expected": "clu hlt io ",
+    "reference_actual": "clu hlt io ",
+    "alternative_actual": "clu hlt io ",
+    "match": true
+  }
+]

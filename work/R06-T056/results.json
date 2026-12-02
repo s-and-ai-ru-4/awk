@@ -1,0 +1,14 @@
+{
+  "task": "R06-T056",
+  "exercise": "exercises/practice/crypto-square",
+  "reference_cases_passed": 8,
+  "reference_cases_planned": 8,
+  "alternative_cases_passed": 8,
+  "alternative_cases_planned": 8,
+  "negative_guards": {
+    "failing_impl_exit_nonzero": true,
+    "zero_test_detected": true
+  },
+  "learner_stub_unsolved": true,
+  "learner_stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+}
