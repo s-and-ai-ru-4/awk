@@ -1,0 +1,14 @@
+{
+  "task": "R06-T027",
+  "exercise": "exercises/practice/collatz-conjecture",
+  "resolved_paths": {
+    "example": ".meta/example.awk",
+    "solution": "collatz-conjecture.awk",
+    "test": "test-collatz-conjecture.bats"
+  },
+  "stub_unsolved": true,
+  "validator_returncode": 0,
+  "validator_test_count": 6,
+  "micro_examples_passed": 2,
+  "status": "PASS"
+}

@@ -1,0 +1,8 @@
+Processing collatz-conjecture
+1..6
+ok 1 zero steps for one
+ok 2 divide if even
+ok 3 even and odd steps
+ok 4 large number of even and odd steps
+ok 5 zero is an error
+ok 6 negative value is an error

@@ -1,0 +1,74 @@
+{
+  "reference_cases": [
+    {
+      "id": "540a3d51-e7a6-47a5-92a3-4ad1838f0bfd",
+      "name": "zero steps for one",
+      "input": "1",
+      "expected_returncode": 0,
+      "expected_stdout": "0",
+      "actual_returncode": 0,
+      "actual_stdout": "0"
+    },
+    {
+      "id": "3d76a0a6-ea84-444a-821a-f7857c2c1859",
+      "name": "divide if even",
+      "input": "16",
+      "expected_returncode": 0,
+      "expected_stdout": "4",
+      "actual_returncode": 0,
+      "actual_stdout": "4"
+    },
+    {
+      "id": "754dea81-123c-429e-b8bc-db20b05a87b9",
+      "name": "even and odd steps",
+      "input": "12",
+      "expected_returncode": 0,
+      "expected_stdout": "9",
+      "actual_returncode": 0,
+      "actual_stdout": "9"
+    },
+    {
+      "id": "ecfd0210-6f85-44f6-8280-f65534892ff6",
+      "name": "large number of even and odd steps",
+      "input": "1000000",
+      "expected_returncode": 0,
+      "expected_stdout": "152",
+      "actual_returncode": 0,
+      "actual_stdout": "152"
+    },
+    {
+      "id": "2187673d-77d6-4543-975e-66df6c50e2da",
+      "name": "zero is an error",
+      "input": "0",
+      "expected_returncode": 1,
+      "expected_stdout": "",
+      "actual_returncode": 1,
+      "actual_stdout": ""
+    },
+    {
+      "id": "ec11f479-56bc-47fd-a434-bcd7a31a7a2e",
+      "name": "negative value is an error",
+      "input": "-15",
+      "expected_returncode": 1,
+      "expected_stdout": "",
+      "actual_returncode": 1,
+      "actual_stdout": ""
+    }
+  ],
+  "micro_examples": [
+    {
+      "name": "numeric_coercion_valid",
+      "program": "BEGIN { field = \"16\"; print field / 2 }",
+      "expected": "8",
+      "actual": "8",
+      "returncode": 0
+    },
+    {
+      "name": "numeric_coercion_pitfall_trailing_text",
+      "program": "BEGIN { field = \"16abc\"; print (field < 1), field / 2 }",
+      "expected": "0 8",
+      "actual": "0 8",
+      "returncode": 0
+    }
+  ]
+}
