@@ -1,0 +1,19 @@
+{
+  "task": "R06-T058",
+  "exercise": "exercises/practice/knapsack",
+  "real_config_check": "OK: /Users/aalokyadav/.gemini/antigravity/scratch/deepanshu-awk/exercises/practice/knapsack -> solution=['knapsack.awk'], test=['test-knapsack.bats'], example=['.meta/example.awk']",
+  "invalid_fixtures_failed": 3,
+  "cases_passed": 7,
+  "cases_planned": 7,
+  "named_cases_verified": [
+    "no items",
+    "one item, too heavy",
+    "five items (cannot be greedy by weight)"
+  ],
+  "negative_guards": {
+    "failing_impl_exit_nonzero": true,
+    "zero_test_detected": true
+  },
+  "learner_stub_unsolved": true,
+  "learner_stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+}

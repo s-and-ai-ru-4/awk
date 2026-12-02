@@ -1,0 +1,20 @@
+[
+  {
+    "fixture": "missing_reference",
+    "returncode": 1,
+    "expected_reason": "does not exist",
+    "stderr": "ERROR: example: declared file does not exist: '.meta/missing.awk'"
+  },
+  {
+    "fixture": "missing_test",
+    "returncode": 1,
+    "expected_reason": "does not exist",
+    "stderr": "ERROR: test: declared file does not exist: 'missing-test.bats'"
+  },
+  {
+    "fixture": "outside_exercise_path",
+    "returncode": 1,
+    "expected_reason": "parent traversal",
+    "stderr": "ERROR: editor: parent traversal '..' is forbidden: '../other/helper.awk'"
+  }
+]

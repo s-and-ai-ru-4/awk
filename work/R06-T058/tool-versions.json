@@ -1,0 +1,7 @@
+{
+  "python": "3.9.6",
+  "gawk": "GNU Awk 5.4.2, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)",
+  "bats": "Bats 1.14.0",
+  "bash": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)",
+  "jq": "jq-1.7.1-apple"
+}

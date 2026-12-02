@@ -1,0 +1,9 @@
+Processing knapsack
+1..7
+ok 1 no items
+ok 2 one item, too heavy
+ok 3 five items (cannot be greedy by weight)
+ok 4 five items (cannot be greedy by value)
+ok 5 example knapsack
+ok 6 8 items
+ok 7 15 items
