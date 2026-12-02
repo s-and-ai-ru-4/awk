@@ -1,0 +1,19 @@
+{
+  "task": "R06-T023",
+  "exercise": "exercises/practice/ocr-numbers",
+  "resolved_paths": {
+    "example": ".meta/example.awk",
+    "solution": "ocr-numbers.awk",
+    "test": "test-ocr-numbers.bats"
+  },
+  "stub_unsolved": true,
+  "baseline_returncode": 0,
+  "baseline_test_count": 18,
+  "mutant_returncode": 1,
+  "mutant_test_count": 18,
+  "rejecting_test": {
+    "id": "5ee54e1a-b554-4bf3-a056-9a7976c3f7e8",
+    "name": "Recognizes 0"
+  },
+  "status": "PASS"
+}

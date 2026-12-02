@@ -1,0 +1,39 @@
+{
+  "exercise": "exercises/practice/ocr-numbers",
+  "mutant": {
+    "old": "digit[\" _ | ||_|\"] = \"0\"",
+    "new": "digit[\" _ | ||_|\"] = \"9\""
+  },
+  "probes": [
+    {
+      "id": "5ee54e1a-b554-4bf3-a056-9a7976c3f7e8",
+      "name": "Recognizes 0",
+      "input": " _ \n| |\n|_|\n   \n",
+      "expected": "0",
+      "original_actual": "0",
+      "original_returncode": 0,
+      "mutant_actual": "9",
+      "mutant_returncode": 0
+    },
+    {
+      "id": "027ada25-17fd-4d78-aee6-35a19623639d",
+      "name": "Recognizes 1",
+      "input": "   \n  |\n  |\n   \n",
+      "expected": "1",
+      "original_actual": "1",
+      "original_returncode": 0,
+      "mutant_actual": "1",
+      "mutant_returncode": 0
+    },
+    {
+      "id": "3cce2dbd-01d9-4f94-8fae-419a822e89bb",
+      "name": "Unreadable but correctly sized inputs return ?",
+      "input": "   \n  _\n  |\n   \n",
+      "expected": "?",
+      "original_actual": "?",
+      "original_returncode": 0,
+      "mutant_actual": "?",
+      "mutant_returncode": 0
+    }
+  ]
+}
