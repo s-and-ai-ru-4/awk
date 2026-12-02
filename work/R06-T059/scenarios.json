@@ -1,0 +1,28 @@
+[
+  {
+    "scenario": "real_reference",
+    "exit": 0,
+    "planned": 14,
+    "passed": 14,
+    "temp_cleaned": true,
+    "hashes_unchanged": true
+  },
+  {
+    "scenario": "failing_reference",
+    "exit": 1,
+    "temp_cleaned": true,
+    "hashes_unchanged": true
+  },
+  {
+    "scenario": "empty_tests",
+    "exit": 3,
+    "temp_cleaned": true,
+    "hashes_unchanged": true
+  },
+  {
+    "scenario": "interrupted_sigint",
+    "exit": 130,
+    "temp_cleaned": true,
+    "hashes_unchanged": true
+  }
+]

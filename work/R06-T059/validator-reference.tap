@@ -1,0 +1,17 @@
+Processing isogram
+1..14
+ok 1 empty string
+ok 2 isogram with only lower case characters
+ok 3 word with one duplicated character
+ok 4 word with one duplicated character from the end of the alphabet
+ok 5 longest reported english isogram
+ok 6 word with duplicated character in mixed case
+ok 7 word with duplicated character in mixed case, lowercase first
+ok 8 hypothetical isogrammic word with hyphen
+ok 9 hypothetical word with duplicated character following hyphen
+ok 10 isogram with duplicated hyphen
+ok 11 made-up name that is an isogram
+ok 12 duplicated character in the middle
+ok 13 same first and last characters
+ok 14 word with duplicated character and with two hyphens
+PASS: 14/14 cases passed (learner files untouched).

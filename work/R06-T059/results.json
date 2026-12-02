@@ -1,0 +1,46 @@
+{
+  "task": "R06-T059",
+  "exercise": "exercises/practice/isogram",
+  "cases_passed": 14,
+  "cases_planned": 14,
+  "named_cases_verified": [
+    "empty string",
+    "isogram with only lower case characters",
+    "word with one duplicated character"
+  ],
+  "scenarios": [
+    {
+      "scenario": "real_reference",
+      "exit": 0,
+      "planned": 14,
+      "passed": 14,
+      "temp_cleaned": true,
+      "hashes_unchanged": true
+    },
+    {
+      "scenario": "failing_reference",
+      "exit": 1,
+      "temp_cleaned": true,
+      "hashes_unchanged": true
+    },
+    {
+      "scenario": "empty_tests",
+      "exit": 3,
+      "temp_cleaned": true,
+      "hashes_unchanged": true
+    },
+    {
+      "scenario": "interrupted_sigint",
+      "exit": 130,
+      "temp_cleaned": true,
+      "hashes_unchanged": true
+    }
+  ],
+  "learner_stub_unsolved": true,
+  "learner_hashes": {
+    "isogram.awk": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552",
+    "test-isogram.bats": "3cffc9398cfe81a2e88827d0e0caaab03b673ebf66c3586473752e5b72cfe113",
+    ".meta/example.awk": "ddc8241ce5d2339ee38f2b326f299d7e22c3102dd274c8b6e81fbc045fe14255",
+    ".meta/config.json": "d8529aff473cf6e431965125a554cf50da678d5f07bc3bbfc52d350bfa9c4e20"
+  }
+}
