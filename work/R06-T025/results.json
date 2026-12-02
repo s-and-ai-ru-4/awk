@@ -1,0 +1,18 @@
+{
+  "task": "R06-T025",
+  "exercise": "exercises/practice/anagram",
+  "resolved_paths": {
+    "example": ".meta/example.awk",
+    "solution": "anagram.awk",
+    "test": "test-anagram.bats"
+  },
+  "stub_unsolved": true,
+  "validator_returncode": 0,
+  "validator_test_count": 16,
+  "sizes_measured": [
+    32,
+    128,
+    512
+  ],
+  "status": "PASS"
+}

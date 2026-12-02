@@ -1,0 +1,56 @@
+{
+  "timer": "gawk -l time gettimeofday()",
+  "excludes_process_startup": true,
+  "repetitions": 5,
+  "calls_per_repetition": 5000,
+  "measurements": [
+    {
+      "length": 32,
+      "repetitions": 5,
+      "calls_per_repetition": 5000,
+      "split_entries": 32,
+      "loop_iterations": 32,
+      "samples_seconds": [
+        0.017713,
+        0.017205,
+        0.017436,
+        0.017664,
+        0.017696
+      ],
+      "median_seconds": 0.017664,
+      "us_per_call_median": 3.533
+    },
+    {
+      "length": 128,
+      "repetitions": 5,
+      "calls_per_repetition": 5000,
+      "split_entries": 128,
+      "loop_iterations": 128,
+      "samples_seconds": [
+        0.063238,
+        0.063,
+        0.063129,
+        0.064557,
+        0.066316
+      ],
+      "median_seconds": 0.063238,
+      "us_per_call_median": 12.648
+    },
+    {
+      "length": 512,
+      "repetitions": 5,
+      "calls_per_repetition": 5000,
+      "split_entries": 512,
+      "loop_iterations": 512,
+      "samples_seconds": [
+        0.244366,
+        0.242483,
+        0.242804,
+        0.245434,
+        0.244172
+      ],
+      "median_seconds": 0.244172,
+      "us_per_call_median": 48.834
+    }
+  ]
+}
