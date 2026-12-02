@@ -1,0 +1,23 @@
+[
+  {
+    "case": "empty sentence",
+    "input": "",
+    "expected": "false",
+    "actual": "false",
+    "exit": 0
+  },
+  {
+    "case": "perfect lower case",
+    "input": "abcdefghijklmnopqrstuvwxyz",
+    "expected": "true",
+    "actual": "true",
+    "exit": 0
+  },
+  {
+    "case": "only lower case",
+    "input": "the quick brown fox jumps over the lazy dog",
+    "expected": "true",
+    "actual": "true",
+    "exit": 0
+  }
+]

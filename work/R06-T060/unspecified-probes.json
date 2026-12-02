@@ -1,0 +1,14 @@
+[
+  {
+    "probe": "zero_byte_eof",
+    "stdin": "",
+    "exit": 0,
+    "stdout": ""
+  },
+  {
+    "probe": "multiline_split",
+    "stdin": "abcdefghijklm\nnopqrstuvwxyz\n",
+    "exit": 0,
+    "stdout": "false\nfalse\n"
+  }
+]
