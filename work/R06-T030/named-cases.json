@@ -1,0 +1,23 @@
+[
+  {
+    "case": "Orange and orange and black",
+    "input": "orange orange black",
+    "expected": "33 ohms",
+    "actual": "33 ohms",
+    "exit": 0
+  },
+  {
+    "case": "Blue and grey and brown",
+    "input": "blue grey brown",
+    "expected": "680 ohms",
+    "actual": "680 ohms",
+    "exit": 0
+  },
+  {
+    "case": "Red and black and red",
+    "input": "red black red",
+    "expected": "2 kiloohms",
+    "actual": "2 kiloohms",
+    "exit": 0
+  }
+]

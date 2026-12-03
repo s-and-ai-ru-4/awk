@@ -1,0 +1,23 @@
+[
+  {
+    "probe": "zero_byte_eof",
+    "stdin": "",
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "probe": "uppercase_color",
+    "stdin": "Orange orange black\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "invalid color\n"
+  },
+  {
+    "probe": "missing_third_band",
+    "stdin": "orange orange\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "invalid color\n"
+  }
+]
