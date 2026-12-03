@@ -1,0 +1,48 @@
+{
+  "mutation": {
+    "target_function": "verse",
+    "original": "if (critters[j] == \"spider\")",
+    "mutant": "if (critters[j] == \"never\")"
+  },
+  "probes": [
+    {
+      "id": "751dce68-9412-496e-b6e8-855998c56166",
+      "name": "fly",
+      "start": 1,
+      "end": 1,
+      "expected": "I know an old lady who swallowed a fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "original_actual": "I know an old lady who swallowed a fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "original_matches_expected": true,
+      "mutant_actual": "I know an old lady who swallowed a fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "mutant_matches_expected": true,
+      "original_returncode": 0,
+      "mutant_returncode": 0
+    },
+    {
+      "id": "6c56f861-0c5e-4907-9a9d-b2efae389379",
+      "name": "spider",
+      "start": 2,
+      "end": 2,
+      "expected": "I know an old lady who swallowed a spider.\nIt wriggled and jiggled and tickled inside her.\nShe swallowed the spider to catch the fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "original_actual": "I know an old lady who swallowed a spider.\nIt wriggled and jiggled and tickled inside her.\nShe swallowed the spider to catch the fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "original_matches_expected": true,
+      "mutant_actual": "I know an old lady who swallowed a spider.\nIt wriggled and jiggled and tickled inside her.\nShe swallowed the spider to catch the fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "mutant_matches_expected": true,
+      "original_returncode": 0,
+      "mutant_returncode": 0
+    },
+    {
+      "id": "3edf5f33-bef1-4e39-ae67-ca5eb79203fa",
+      "name": "bird",
+      "start": 3,
+      "end": 3,
+      "expected": "I know an old lady who swallowed a bird.\nHow absurd to swallow a bird!\nShe swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.\nShe swallowed the spider to catch the fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "original_actual": "I know an old lady who swallowed a bird.\nHow absurd to swallow a bird!\nShe swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.\nShe swallowed the spider to catch the fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "original_matches_expected": true,
+      "mutant_actual": "I know an old lady who swallowed a bird.\nHow absurd to swallow a bird!\nShe swallowed the bird to catch the spider.\nShe swallowed the spider to catch the fly.\nI don't know why she swallowed the fly. Perhaps she'll die.",
+      "mutant_matches_expected": false,
+      "original_returncode": 0,
+      "mutant_returncode": 0
+    }
+  ]
+}

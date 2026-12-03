@@ -1,0 +1,22 @@
+{
+  "task": "R06-T033",
+  "exercise": "exercises/practice/food-chain",
+  "resolved_paths": {
+    "solution": "food-chain.awk",
+    "test": "test-food-chain.bats",
+    "example": ".meta/example.awk"
+  },
+  "baseline_returncode": 0,
+  "baseline_passed": 10,
+  "baseline_planned": 10,
+  "mutant_returncode": 1,
+  "mutant_passed": 3,
+  "mutant_failed": 7,
+  "rejecting_test": {
+    "id": "3edf5f33-bef1-4e39-ae67-ca5eb79203fa",
+    "name": "bird"
+  },
+  "zero_test_detected": true,
+  "learner_stub_unsolved": true,
+  "learner_stub_sha256": "5fd178f9b7b21c9d8ef7647ffa424953505fe796996bd48de841d44b48ac9f47"
+}

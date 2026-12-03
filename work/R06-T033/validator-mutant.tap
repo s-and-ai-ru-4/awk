@@ -1,0 +1,271 @@
+Processing food-chain
+1..10
+ok 1 fly
+ok 2 spider
+not ok 3 bird
+# (from function `assert_output' in file bats-extra.bash, line 394,
+#  in test file test-food-chain.bats, line 44)
+#   `assert_output "$expected"' failed
+#
+# -- output differs --
+# expected (5 lines):
+#   I know an old lady who swallowed a bird.
+#   How absurd to swallow a bird!
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# actual (5 lines):
+#   I know an old lady who swallowed a bird.
+#   How absurd to swallow a bird!
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# --
+#
+not ok 4 cat
+# (from function `assert_output' in file bats-extra.bash, line 394,
+#  in test file test-food-chain.bats, line 60)
+#   `assert_output "$expected"' failed
+#
+# -- output differs --
+# expected (6 lines):
+#   I know an old lady who swallowed a cat.
+#   Imagine that, to swallow a cat!
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# actual (6 lines):
+#   I know an old lady who swallowed a cat.
+#   Imagine that, to swallow a cat!
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# --
+#
+not ok 5 dog
+# (from function `assert_output' in file bats-extra.bash, line 394,
+#  in test file test-food-chain.bats, line 77)
+#   `assert_output "$expected"' failed
+#
+# -- output differs --
+# expected (7 lines):
+#   I know an old lady who swallowed a dog.
+#   What a hog, to swallow a dog!
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# actual (7 lines):
+#   I know an old lady who swallowed a dog.
+#   What a hog, to swallow a dog!
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# --
+#
+not ok 6 goat
+# (from function `assert_output' in file bats-extra.bash, line 394,
+#  in test file test-food-chain.bats, line 95)
+#   `assert_output "$expected"' failed
+#
+# -- output differs --
+# expected (8 lines):
+#   I know an old lady who swallowed a goat.
+#   Just opened her throat and swallowed a goat!
+#   She swallowed the goat to catch the dog.
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# actual (8 lines):
+#   I know an old lady who swallowed a goat.
+#   Just opened her throat and swallowed a goat!
+#   She swallowed the goat to catch the dog.
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# --
+#
+not ok 7 cow
+# (from function `assert_output' in file bats-extra.bash, line 394,
+#  in test file test-food-chain.bats, line 114)
+#   `assert_output "$expected"' failed
+#
+# -- output differs --
+# expected (9 lines):
+#   I know an old lady who swallowed a cow.
+#   I don't know how she swallowed a cow!
+#   She swallowed the cow to catch the goat.
+#   She swallowed the goat to catch the dog.
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# actual (9 lines):
+#   I know an old lady who swallowed a cow.
+#   I don't know how she swallowed a cow!
+#   She swallowed the cow to catch the goat.
+#   She swallowed the goat to catch the dog.
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# --
+#
+ok 8 horse
+not ok 9 multiple verses
+# (from function `assert_output' in file bats-extra.bash, line 394,
+#  in test file test-food-chain.bats, line 149)
+#   `assert_output "$expected"' failed
+#
+# -- output differs --
+# expected (13 lines):
+#   I know an old lady who swallowed a fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a spider.
+#   It wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a bird.
+#   How absurd to swallow a bird!
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# actual (13 lines):
+#   I know an old lady who swallowed a fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a spider.
+#   It wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a bird.
+#   How absurd to swallow a bird!
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+# --
+#
+not ok 10 full song
+# (from function `assert_output' in file bats-extra.bash, line 394,
+#  in test file test-food-chain.bats, line 209)
+#   `assert_output "$expected"' failed
+#
+# -- output differs --
+# expected (50 lines):
+#   I know an old lady who swallowed a fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a spider.
+#   It wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a bird.
+#   How absurd to swallow a bird!
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a cat.
+#   Imagine that, to swallow a cat!
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a dog.
+#   What a hog, to swallow a dog!
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a goat.
+#   Just opened her throat and swallowed a goat!
+#   She swallowed the goat to catch the dog.
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a cow.
+#   I don't know how she swallowed a cow!
+#   She swallowed the cow to catch the goat.
+#   She swallowed the goat to catch the dog.
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider that wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a horse.
+#   She's dead, of course!
+# actual (50 lines):
+#   I know an old lady who swallowed a fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a spider.
+#   It wriggled and jiggled and tickled inside her.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a bird.
+#   How absurd to swallow a bird!
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a cat.
+#   Imagine that, to swallow a cat!
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a dog.
+#   What a hog, to swallow a dog!
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a goat.
+#   Just opened her throat and swallowed a goat!
+#   She swallowed the goat to catch the dog.
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a cow.
+#   I don't know how she swallowed a cow!
+#   She swallowed the cow to catch the goat.
+#   She swallowed the goat to catch the dog.
+#   She swallowed the dog to catch the cat.
+#   She swallowed the cat to catch the bird.
+#   She swallowed the bird to catch the spider.
+#   She swallowed the spider to catch the fly.
+#   I don't know why she swallowed the fly. Perhaps she'll die.
+#
+#   I know an old lady who swallowed a horse.
+#   She's dead, of course!
+# --
+#
