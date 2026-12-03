@@ -1,0 +1,24 @@
+Processing robot-simulator
+1..21
+ok 1 Robots are created with a position and direction
+ok 2 Robots are created with a default position and direction
+ok 3 Negative positions are allowed
+ok 4 changes the direction from north to east
+ok 5 changes the direction from east to south
+ok 6 changes the direction from south to west
+ok 7 changes the direction from west to north
+ok 8 changes the direction from north to west
+ok 9 changes the direction from west to south
+ok 10 changes the direction from south to east
+ok 11 changes the direction from east to north
+ok 12 increases the y coordinate one when facing north
+ok 13 decreases the y coordinate by one when facing south
+ok 14 increases the x coordinate by one when facing east
+ok 15 decreases the x coordinate by one when facing west
+ok 16 instructions to move east and north from README
+ok 17 instructions to move west and north
+ok 18 instructions to move west and south
+ok 19 instructions to move east and north
+ok 20 invalid direction
+ok 21 invalid instructions
+PASS: 21/21 cases passed (learner files untouched).
