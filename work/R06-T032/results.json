@@ -1,0 +1,29 @@
+{
+  "task": "R06-T032",
+  "exercise": "exercises/practice/mazy-mice",
+  "resolved_paths": {
+    "solution": "mazy-mice.awk",
+    "test": "test-mazy-mice.bats",
+    "example": ".meta/example.awk",
+    "editor": "test-maze.awk"
+  },
+  "course_check_output": "R06-T032 check OK: 10/10 cases passed identically across two fresh copies; hand-maintained test-mazy-mice.bats matches committed file.",
+  "cases_passed": 10,
+  "cases_planned": 10,
+  "named_cases_verified": [
+    "the smallest square maze is perfect",
+    "the small rectangular maze is perfect",
+    "the square maze is perfect"
+  ],
+  "negative_guards": {
+    "failing_impl_exit_nonzero": true,
+    "zero_test_detected": true
+  },
+  "learner_stub_unsolved": true,
+  "learner_hashes": {
+    "mazy-mice.awk": "3f5fc4eaeb6ef7a197f11b8e93d663df706fd2eba26d41cdb8770237511a6e55",
+    "test-mazy-mice.bats": "4385b9504632c35cb2395c164b41d6e958e0824280f6d3484ebe34613a083131",
+    "test-maze.awk": "2e3e1678dcd9d8da68f281a0dc399e24b7af6a9f9ea37ad5b010f86cde1176b2",
+    ".meta/config.json": "3cc1a576751bd8f2a0a40cfdb0bdd183517867e70a0ca2c90631a0e85ea2cb3b"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "case": "the smallest square maze is perfect",
+    "rows": 5,
+    "cols": 5,
+    "seed": null,
+    "maze_dimensions": "11x11",
+    "expected": "The maze is perfect.",
+    "actual": "The maze is perfect.",
+    "verifier_returncode": 0
+  },
+  {
+    "case": "the small rectangular maze is perfect",
+    "rows": 5,
+    "cols": 10,
+    "seed": null,
+    "maze_dimensions": "11x21",
+    "expected": "The maze is perfect.",
+    "actual": "The maze is perfect.",
+    "verifier_returncode": 0
+  },
+  {
+    "case": "the square maze is perfect",
+    "rows": 10,
+    "cols": 10,
+    "seed": null,
+    "maze_dimensions": "21x21",
+    "expected": "The maze is perfect.",
+    "actual": "The maze is perfect.",
+    "verifier_returncode": 0
+  }
+]

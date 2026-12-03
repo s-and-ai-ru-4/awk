@@ -1,0 +1,31 @@
+{
+  "generator_mode": "hand-maintained (no .meta/template.j2 or .meta/tests.toml)",
+  "committed_test_sha256": "4385b9504632c35cb2395c164b41d6e958e0824280f6d3484ebe34613a083131",
+  "copy_a_test_sha256": "4385b9504632c35cb2395c164b41d6e958e0824280f6d3484ebe34613a083131",
+  "copy_b_test_sha256": "4385b9504632c35cb2395c164b41d6e958e0824280f6d3484ebe34613a083131",
+  "normalized_identical": true,
+  "copy_a_cases": [
+    "the smallest square maze is perfect",
+    "the small rectangular maze is perfect",
+    "the square maze is perfect",
+    "the large rectangular maze is perfect",
+    "the rectangular maze with aspect 2:1 is perfect",
+    "the huge rectangular maze is perfect",
+    "the huge square maze is perfect",
+    "if the seed parameter is specified, the perfect maze generated",
+    "if the seed parameter is omitted, random mazes should be generated",
+    "if the seed parameter is specified, the same maze should be generated"
+  ],
+  "copy_b_cases": [
+    "the smallest square maze is perfect",
+    "the small rectangular maze is perfect",
+    "the square maze is perfect",
+    "the large rectangular maze is perfect",
+    "the rectangular maze with aspect 2:1 is perfect",
+    "the huge rectangular maze is perfect",
+    "the huge square maze is perfect",
+    "if the seed parameter is specified, the perfect maze generated",
+    "if the seed parameter is omitted, random mazes should be generated",
+    "if the seed parameter is specified, the same maze should be generated"
+  ]
+}

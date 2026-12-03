@@ -1,0 +1,12 @@
+Processing mazy-mice
+1..10
+ok 1 the smallest square maze is perfect
+ok 2 the small rectangular maze is perfect
+ok 3 the square maze is perfect
+ok 4 the large rectangular maze is perfect
+ok 5 the rectangular maze with aspect 2:1 is perfect
+ok 6 the huge rectangular maze is perfect
+ok 7 the huge square maze is perfect
+ok 8 if the seed parameter is specified, the perfect maze generated
+ok 9 if the seed parameter is omitted, random mazes should be generated
+ok 10 if the seed parameter is specified, the same maze should be generated
