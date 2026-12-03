@@ -1,0 +1,24 @@
+{
+  "task": "R06-T028",
+  "exercise": "exercises/practice/say",
+  "resolved_paths": {
+    "solution": "say.awk",
+    "test": "test-say.bats",
+    "example": ".meta/example.awk"
+  },
+  "real_config_check": "OK: /Users/Bhavyaaswani01/Desktop/awk/exercises/practice/say -> solution=['say.awk'], test=['test-say.bats'], example=['.meta/example.awk'], editor=[]",
+  "invalid_fixtures_failed": 3,
+  "cases_passed": 19,
+  "cases_planned": 19,
+  "named_cases_verified": [
+    "zero",
+    "one",
+    "fourteen"
+  ],
+  "negative_guards": {
+    "failing_impl_exit_nonzero": true,
+    "zero_test_detected": true
+  },
+  "learner_stub_unsolved": true,
+  "learner_stub_sha256": "f24fb8f97ca628345685ef6e78f349d5cfe86bee162f48c84ce2842abed28552"
+}
